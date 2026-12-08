@@ -914,12 +914,9 @@
         }
 
         .chapter[data-name="六处"] .rites {
-            grid-template-columns: repeat(6, 1fr);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 16px;
         }
-
-        .chapter[data-name="六处"] .rite:nth-child(-n+3) { grid-column: span 2; }
-        .chapter[data-name="六处"] .rite:nth-child(n+4) { grid-column: span 3; }
 
         .chapter[data-name="六处"] .rite {
             --rx: 0deg;
@@ -1024,6 +1021,7 @@
         .chapter.play[data-name="六处"] .rite:nth-child(3) { animation-delay: 200ms; }
         .chapter.play[data-name="六处"] .rite:nth-child(4) { animation-delay: 280ms; }
         .chapter.play[data-name="六处"] .rite:nth-child(5) { animation-delay: 360ms; }
+        .chapter.play[data-name="六处"] .rite:nth-child(6) { animation-delay: 440ms; }
 
         .chapter.play[data-name="六处"] .rite-emo {
             animation: trophy-pop 760ms cubic-bezier(.16, 1.35, .3, 1) both;
@@ -1034,12 +1032,14 @@
         .chapter.play[data-name="六处"] .rite:nth-child(3) .rite-emo { animation-delay: 280ms; }
         .chapter.play[data-name="六处"] .rite:nth-child(4) .rite-emo { animation-delay: 360ms; }
         .chapter.play[data-name="六处"] .rite:nth-child(5) .rite-emo { animation-delay: 440ms; }
+        .chapter.play[data-name="六处"] .rite:nth-child(6) .rite-emo { animation-delay: 520ms; }
 
         .chapter.play[data-name="六处"] .rite-sheen::before { animation: rite-shine 980ms ease forwards; }
         .chapter.play[data-name="六处"] .rite:nth-child(2) .rite-sheen::before { animation-delay: 140ms; }
         .chapter.play[data-name="六处"] .rite:nth-child(3) .rite-sheen::before { animation-delay: 220ms; }
         .chapter.play[data-name="六处"] .rite:nth-child(4) .rite-sheen::before { animation-delay: 300ms; }
         .chapter.play[data-name="六处"] .rite:nth-child(5) .rite-sheen::before { animation-delay: 380ms; }
+        .chapter.play[data-name="六处"] .rite:nth-child(6) .rite-sheen::before { animation-delay: 460ms; }
 
         .rite-mark {
             position: absolute;
@@ -2340,9 +2340,12 @@
 
         <section class="chapter" data-name="六处" data-scene="milestones">
             <div class="sheet">
-                <p class="eyebrow">Five things</p>
-                <h2>今年我留下的五件事</h2>
-                <p class="slot" style="margin-bottom: 14px">存款到了，工作满意了，人也走出去了。心比年初稳，烟也放下了。</p>
+                <p class="eyebrow">Six things</p>
+                <h2>今年我留下的六件事</h2>
+                <div class="milestones-intro">
+                    <p class="slot">存款到了，工作满意了，人也走出去了。心比年初稳，烟也放下了。</p>
+                    <a class="button" href="../../../open-source/index.html">开源贡献 <span aria-hidden="true">→</span></a>
+                </div>
                 <div class="rite-stage" id="rite-stage">
                     <div class="rites" id="rites"></div>
                 </div>
@@ -2497,7 +2500,8 @@
                 { k: "工作", e: "💼", t: "三月拿到满意的 offer，薪水涨了很多。做出一个稳定的项目，十月又涨了薪。" },
                 { k: "出国", e: "✈️", t: "十一月去了吉隆坡。脚第一次迈出自己熟悉的地方，这一趟是给自己的。" },
                 { k: "心理素质", e: "🌊", t: "裁员、压榨，都接住了。心没有散。比年初稳，也比年初硬。" },
-                { k: "戒烟", e: "🚭", t: "烟戒掉了。少了一件消耗自己的事，这一口留给以后。" }
+                { k: "戒烟", e: "🚭", t: "烟戒掉了。少了一件消耗自己的事，这一口留给以后。" },
+                { k: "开源社区", e: "🤝", t: "今年，我加入了 Apache-Taipei！" }
             ],
             next: [
                 { k: "睡觉", e: "🌙", bits: ["😴", "🛏️", "✨"], t: "正常地睡。把夜里还给自己。" },
@@ -3277,7 +3281,7 @@
         const contents = document.getElementById("contents");
         const counter = document.getElementById("chapter-counter");
         const readingProgress = document.querySelector(".reading-progress");
-        const chapterNames = { "十二月": "十二个月", "六处": "五件事" };
+        const chapterNames = { "十二月": "十二个月", "六处": "六件事" };
 
         chapters.forEach((chapter, i) => {
             const name = chapterNames[chapter.dataset.name] || chapter.dataset.name;

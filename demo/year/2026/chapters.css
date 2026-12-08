@@ -189,6 +189,15 @@
 .wipe-notes strong { color: var(--accent-strong); }
 
 /* Achievements */
+.milestones-intro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 20px;
+    margin-bottom: 14px;
+}
+.milestones-intro .button { gap: 6px; }
 .chapter[data-name="六处"] .rites { gap: 12px; }
 .rite-stage { border-radius: 0; overflow: visible; }
 .chapter[data-name="六处"] .rite, .chapter[data-name="六处"] .rite.on {

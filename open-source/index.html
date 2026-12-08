@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eff9ef">
+    <meta name="description" content="Bryan Yang 在 Apache IoTDB、Apache TsFile、Vue 和 Vite 的开源贡献与合并记录。">
+    <title>开源贡献 · Bryan Yang</title>
+    <link rel="stylesheet" href="../assets/styles.css?v=10">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home contributions">
+    <nav class="site-nav" aria-label="主导航">
+        <a class="brand" href="../index.html" aria-label="Bryan Yang 首页">
+            <span class="brand-mark"><img src="../demo/year/2026/avatar.webp" alt="" width="36" height="36"></span>
+            <span>Bryan Yang</span>
+        </a>
+        <a class="back-link" href="../demo/year/2026/index.html?c=7">2026 年度总结 <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <main class="contribution-log">
+        <header class="log-heading">
+            <p class="eyebrow">2026</p>
+            <h1>开源贡献</h1>
+            <p>从时序数据库到前端工具，这里选了几次我在 2026 年合入上游的改动。</p>
+        </header>
+
+        <div class="projects">
+            <article>
+                <header class="project-heading">
+                    <img src="../resume/assets/logos/iotdb.svg" alt="" width="48" height="48">
+                    <div><h2>Apache IoTDB</h2><p>时序数据库</p></div>
+                </header>
+                <ul class="pulls">
+                    <li><a href="https://github.com/apache/iotdb/pull/18006"><span>为表模型实现 FFT 表函数，支持用 SQL 分析时序数据的频谱</span><small>#18006</small></a></li>
+                    <li><a href="https://github.com/apache/iotdb/pull/19533"><span>修复 CLI 导入 CSV 时对时间戳字段的处理，并报告转换错误</span><small>#19533</small></a></li>
+                </ul>
+                <a class="project-history" href="https://github.com/apache/iotdb/pulls?q=is%3Apr+author%3ADaZuiZui" aria-label="查看我在 Apache IoTDB 的全部 PR">全部 PR <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+                <header class="project-heading">
+                    <img class="tsfile-mark" src="../resume/assets/logos/tsfile.svg" alt="" width="48" height="48">
+                    <div><h2>Apache TsFile</h2><p>时序文件格式</p></div>
+                </header>
+                <ul class="pulls">
+                    <li><a href="https://github.com/apache/tsfile/pull/1180"><span>修复 Python 的 Tablet 增删列后，列名与数据错位的问题</span><small>#1180</small></a></li>
+                    <li><a href="https://github.com/apache/tsfile/pull/1197"><span>修复 Java 表查询中对时间列的空值判断</span><small>#1197</small></a></li>
+                </ul>
+                <a class="project-history" href="https://github.com/apache/tsfile/pulls?q=is%3Apr+author%3ADaZuiZui" aria-label="查看我在 Apache TsFile 的全部 PR">全部 PR <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+                <header class="project-heading">
+                    <img src="../resume/assets/logos/vue.svg" alt="" width="48" height="48">
+                    <div><h2>Vue</h2><p>编译器与运行时</p></div>
+                </header>
+                <ul class="pulls">
+                    <li><a href="https://github.com/vuejs/core/pull/15051"><span>修复编译器把内部分支 key 传给作用域插槽的问题</span><small>#15051</small></a></li>
+                    <li><a href="https://github.com/vuejs/core/pull/15291"><span>避免缓存已经卸载的 Suspense 子组件</span><small>#15291</small></a></li>
+                </ul>
+                <a class="project-history" href="https://github.com/vuejs/core/pulls?q=is%3Apr+author%3ADaZuiZui" aria-label="查看我在 Vue 的全部 PR">全部 PR <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+                <header class="project-heading">
+                    <img src="vite.svg" alt="" width="48" height="48">
+                    <div><h2>Vite</h2><p>前端构建工具</p></div>
+                </header>
+                <ul class="pulls">
+                    <li><a href="https://github.com/vitejs/vite/pull/23009"><span>修复服务端热更新后，模块运行器把已完成加载的模块误判为循环依赖的问题</span><small>#23009</small></a></li>
+                </ul>
+                <a class="project-history" href="https://github.com/vitejs/vite/pulls?q=is%3Apr+author%3ADaZuiZui" aria-label="查看我在 Vite 的全部 PR">全部 PR <span aria-hidden="true">↗</span></a>
+            </article>
+        </div>
+    </main>
+</body>
+</html>
