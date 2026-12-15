@@ -188,22 +188,72 @@
 .wipe-notes p { display: grid; align-content: start; gap: 5px; font-size: 16px; line-height: 1.75; }
 .wipe-notes strong { color: var(--accent-strong); }
 
-/* Achievements */
-.milestones-intro {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px 20px;
-    margin-bottom: 14px;
+/* The month picker and the full chart share the same curve. */
+#month-trend {
+    display: block;
+    width: 100%;
+    height: clamp(56px, 10vh, 106px);
+    cursor: pointer;
+    margin-bottom: 4px;
 }
-.milestones-intro .button { gap: 6px; }
-.chapter[data-name="六处"] .rites { gap: 12px; }
+.trend-line { stroke: #589778; fill: none; stroke-width: 1.8; vector-effect: non-scaling-stroke; }
+.mood-dot, .pulse-nib, .pulse-ring { stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.mood-dot { stroke: #589778; stroke-width: 7; }
+.mood-dot.current { stroke: #075d3e; stroke-width: 13; }
+.month-axis { display: none; }
+@media (max-width: 900px), (orientation: landscape) and (max-width: 980px) and (pointer: coarse) {
+    .month-axis {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        text-align: center;
+        margin-bottom: 10px;
+        color: var(--muted);
+        font: 500 11px/1.3 var(--mono);
+    }
+    .pulse-wrap .month-axis { color: #bddacb; }
+}
+
+/* Annual highlight */
+.apache-art {
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #fffdf5 0%, #fff5e3 55%, #fce7d9 100%);
+}
+.apache-art::before {
+    content: "";
+    position: absolute;
+    height: 82%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid #cd6d4428;
+    box-shadow: 0 0 0 32px #fff9ed, 0 0 0 33px #cd6d441f, 0 0 0 64px #fffbef60;
+}
+.apache-art img { position: absolute; height: 64%; width: 72%; object-fit: contain; }
+.milestones-intro {
+    display: grid;
+    grid-template-columns: 36% 1fr;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: 1px solid #28463720;
+    border-radius: 10px;
+    background: #fffdf8;
+}
+.milestone-copy { padding: clamp(24px, 4vw, 54px); }
+.milestone-copy .eyebrow { margin-bottom: 10px; font: 600 16px/1.4 var(--sans); }
+.milestone-copy h2 { margin-bottom: 14px; font: 700 clamp(32px, 4.2vw, 58px)/1.2 var(--serif); }
+.milestone-copy h2 span { color: #a73526; font-family: Georgia, serif; }
+.milestones-intro .button { margin-top: 18px; gap: 10px; background: var(--ink-strong); color: #fff; }
+.milestones-intro .button:hover { background: var(--accent-strong); }
+.chapter[data-name="六处"] .rites { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
 .rite-stage { border-radius: 0; overflow: visible; }
 .chapter[data-name="六处"] .rite, .chapter[data-name="六处"] .rite.on {
+    display: grid;
     min-width: 0;
     min-height: 0;
-    padding: 22px 22px 29px;
+    padding: 18px 16px 26px;
+    align-content: start;
     border-radius: 8px;
     filter: none;
     box-shadow: none;
@@ -222,30 +272,31 @@
 .rite-status,.rite-mark { display: none; }
 .chapter[data-name="六处"] .rite.on .rite-sheen::after,
 .chapter[data-name="六处"] .rite.on .rite-ring,
+.chapter[data-name="六处"] .rite.on .rite-orb::after,
 .chapter[data-name="六处"] .rite.on .rite-orbit { display: none; }
 
 /* Responsive pulse chart and focusable month keys */
-.pulse-wrap { padding: 20px; border-radius: 8px; background: #142e28; box-shadow: none; color: #fff; }
-.pulse-readout { display: flex; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+.pulse-wrap { padding: clamp(16px, 3vw, 36px); border-radius: 12px; background: #142e28; box-shadow: none; color: #fff; }
+.pulse-readout { display: flex; gap: 8px 14px; flex-wrap: wrap; align-items: baseline; margin-bottom: 18px; }
 .pulse-readout span { font: 600 13px var(--mono); color: #b7d4c5; }
-.pulse-readout strong { font-size: 26px; line-height: 1.2; }
-.pulse-readout span:last-child { margin-left: auto; }
-svg.pulse { width: 100%; height: 170px; cursor: crosshair; }
+.pulse-readout strong { font: 700 30px/1.2 var(--serif); color: #ecffc6; }
+.pulse-readout span:last-child { font: 450 16px/1.6 var(--sans); color: #e1eee5; }
+svg.pulse { width: 100%; height: clamp(168px, 27vh, 270px); cursor: crosshair; }
 .plot-grid { stroke: #ffffff24; stroke-width: 1; stroke-dasharray: 3 6; vector-effect: non-scaling-stroke; }
 .pulse path#line { stroke: #86aa9b; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .pulse-ink { fill: none; stroke: url(#pulse-ink); stroke-width: 2.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.pulse-point { fill: #bddacb; stroke: #142e28; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.pulse .mood-dot { stroke: #d4f4da; stroke-width: 8; }
 .pulse-guide { stroke: #d9eeac; stroke-opacity: .56; stroke-width: 1; stroke-dasharray: 2 4; vector-effect: non-scaling-stroke; }
-.pulse-ring { fill: #efffc329; stroke: #dbf5b4; stroke-width: 1; vector-effect: non-scaling-stroke; }
-.pulse-nib { fill: #f6ffdd; stroke: #f6ffdd; stroke-width: 3; vector-effect: non-scaling-stroke; }
-.pulse-months { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); gap: 4px; }
+.pulse-ring { stroke: #d4ffa745; stroke-width: 26; }
+.pulse-nib { stroke: #edffae; stroke-width: 11; }
+.pulse-months { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); gap: 4px; margin-top: 10px; }
 .pulse-months button {
     display: grid; gap: 3px; place-content: center;
     min-width: 0; min-height: 48px; padding: 4px 0;
     color: #bcdbcd; border: 1px solid #426153; border-radius: 4px;
     font: 500 12px var(--sans); line-height: 1.25;
 }
-.pulse-months button strong { color: white; font-size: 14px; }
+.pulse-months button strong { color: white; font-size: 13px; text-wrap: balance; }
 .pulse-months button[aria-pressed="true"] { background: #c5efae; border-color: #c5efae; }
 .pulse-months button[aria-pressed="true"], .pulse-months button[aria-pressed="true"] strong { color: #123b25; }
 .pulse-months button:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
@@ -271,6 +322,10 @@ svg.pulse { width: 100%; height: 170px; cursor: crosshair; }
 .goal-copy { font-weight: 450; line-height: 1.65; }
 
 @media (max-width: 900px) {
+    .chapter[data-name="六处"] .rites { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .chapter[data-name="六处"] .rite { grid-column: span 2; }
+    .chapter[data-name="六处"] .rite:nth-last-child(-n+2) { grid-column: span 3; }
+    .pulse-readout span:last-child { flex-basis: 100%; min-height: 3.2em; }
     .chapter .city-sheet { grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr); gap: 24px; }
     .city-sheet h2 { font-size: 36px; }
     .podium { grid-template-columns: 1.1fr 1fr 1fr; }
@@ -281,6 +336,12 @@ svg.pulse { width: 100%; height: 170px; cursor: crosshair; }
 }
 
 @media (max-width: 640px) {
+    #month-trend { height: 56px; }
+    .milestones-intro { grid-template-columns: 1fr; margin-bottom: 12px; }
+    .milestones-intro .apache-art { height: 150px; }
+    .milestone-copy { padding: 20px; }
+    .milestone-copy h2 { font-size: clamp(25px, 7.2vw, 36px); }
+    .milestone-copy .eyebrow { font-size: 14px; }
     .chapter .city-sheet { display: block; }
     .city-head { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 14px; }
     .city-sheet h2 { margin-bottom: 10px; font-size: 32px; }
@@ -312,15 +373,16 @@ svg.pulse { width: 100%; height: 170px; cursor: crosshair; }
         column-gap: 14px;
         padding: 16px 16px 22px;
     }
-    .chapter[data-name="六处"] .rite small { position: static; grid-area: 1/1; align-self: end; text-align: center; }
-    .chapter[data-name="六处"] .rite-orb { grid-area: 2/1; width: 40px; height: 40px; margin: 0; }
+    .chapter[data-name="六处"] .rite-orb { grid-area: 1/1/3; align-self: center; width: 40px; height: 40px; margin: 0; }
     .rite strong { grid-area: 1/2; }
     .rite .slot { grid-area: 2/2; }
-    .pulse-wrap { padding: 14px 10px 10px; }
+    .pulse-wrap { padding: 20px 12px 12px; }
+    .pulse-readout { padding-inline: 6px; margin-bottom: 6px; }
+    .pulse-readout strong { font-size: 25px; }
     svg.pulse { height: 134px; }
     .pulse-months { gap: 4px; }
     .pulse-months button { min-height: 48px; }
-    .pulse-months button strong { font-size: 13px; }
+    .pulse-months button strong { font-size: 12px; }
     .next-goals { gap: 8px; }
     .goal { padding: 12px; }
     .goal-stage { height: 82px; }

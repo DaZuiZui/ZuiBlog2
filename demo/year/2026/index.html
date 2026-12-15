@@ -2269,7 +2269,7 @@
                 <div class="month-head">
                     <div class="month-top">
                         <div>
-                            <p class="eyebrow">Twelve months</p>
+                            <p class="eyebrow">2026 · 心情走向</p>
                             <h2>十二个月</h2>
                         </div>
                         <div class="month-toolbar">
@@ -2282,6 +2282,7 @@
                     </div>
                 </div>
                 <div class="month-picker">
+                    <svg id="month-trend" viewBox="0 0 760 230" preserveAspectRatio="none" aria-hidden="true"></svg>
                     <div class="months" id="months" role="group" aria-label="选择月份"></div>
                 </div>
                 <div class="month-stage" id="month-stage" aria-live="polite"></div>
@@ -2341,11 +2342,16 @@
 
         <section class="chapter" data-name="六处" data-scene="milestones">
             <div class="sheet">
-                <p class="eyebrow">Six things</p>
-                <h2>今年我留下的六件事</h2>
                 <div class="milestones-intro">
-                    <p class="slot">存款到了，工作满意了，人也走出去了。心比年初稳，烟也放下了。</p>
-                    <a class="button" href="../../../open-source/index.html">开源贡献 <span aria-hidden="true">→</span></a>
+                    <div class="apache-art">
+                        <img src="apache-oak.svg" alt="Apache" width="800" height="1231">
+                    </div>
+                    <div class="milestone-copy">
+                        <p class="eyebrow">今年最大的成绩</p>
+                        <h2>我加入了 <span lang="en">Apache</span>！</h2>
+                        <p class="slot">我主要负责维护 Apache IoTDB 和 Apache TsFile。</p>
+                        <a class="button" href="../../../open-source/index.html">开源贡献 <span aria-hidden="true">→</span></a>
+                    </div>
                 </div>
                 <div class="rite-stage" id="rite-stage">
                     <div class="rites" id="rites"></div>
@@ -2355,8 +2361,8 @@
 
         <section class="chapter" data-name="心跳" data-scene="pulse">
             <div class="sheet">
-                <p class="eyebrow">Pulse</p>
-                <h2>这一年的起伏</h2>
+                <p class="eyebrow">2026 · 十二个月</p>
+                <h2>这一年的心情走向</h2>
                 <div class="pulse-wrap">
                     <output class="pulse-readout" id="pulse-readout" aria-live="polite"></output>
                     <svg class="pulse" viewBox="0 0 760 230" id="pulse" preserveAspectRatio="none" role="img" aria-label="十二个月的情绪曲线"></svg>
@@ -2458,18 +2464,18 @@
                 { n: 4, unit: "只", label: "离开我的小伙伴", copy: "十一月，我也和杰米告了别。晚安，杰米。祝你在另外一个世界快乐。", month: 11 }
             ],
             months: [
-                { name: "崩塌", emoji: "💔", season: "深冬", motion: "storm", floats: ["💔", "⛈️", "📉", "🌧️", "🖤"], copy: "悲痛的一月，裁员通知到了。公司即将倒闭，只留最低成本运转。整个人生像一下子塌掉。我到处找自己错在哪，为什么被裁，为什么被抛弃，是不是真的不配这个市场。这个月只剩下对自己的质疑，和疯狂准备面试。失败我可以接受，但我一定要从失败里站起来。" },
-                { name: "崩溃", emoji: "🧧", season: "春节", motion: "snow", floats: ["🧧", "❄️", "🏮", "🥟", "🎆"], copy: "带着失业的沉重回到故乡过年。在家的每一天都很累，像完成任务一样把日子过完，也会想起小时候不好的经历。我其实很不想回家。过完年去了新工作，并不满意，月底就辞了。我讨厌这种恶意压榨。加班我可以接受，无效的加班我坚决拒绝。至今还讨厌那个老板的一句话：必须两周只放一天假，要不心都散了。拜托，我也是需要生活的。" },
-                { name: "裂缝中的阳光", emoji: "🌱", season: "初春", motion: "bloom", floats: ["🌸", "🌱", "✨", "🌷", "🍀"], copy: "三月，我收到一份满意的 offer，薪水涨了很多。老板听了我的经历，特别欣赏我。这家公司给了很大的自由。我们一起做出一个非常稳定的项目。我成长很大，认知也抬高了很多。" },
-                { name: "心情低落", emoji: "🌧️", season: "清明", motion: "rain", floats: ["🌧️", "☔", "🐼", "💧", "🌫️"], copy: "四月，我去了成都旅游。这一趟并不那么开心，心情五味杂陈。还好工作比较顺利。" },
-                { name: "绝望", emoji: "🥀", season: "暮春", motion: "heart", floats: ["🥀", "💔", "🌧️", "😔"], copy: "五月，我和一个很好的伙计吵了起来。后来有好转。这个月整体平平无奇。" },
-                { name: "解放", emoji: "☀️", season: "初夏", motion: "sun", floats: ["☀️", "🌊", "✨", "🍋", "🪁"], copy: "六月，工作比较顺利。情感上也松了下来。我自己也在认真把事情做好。" },
-                { name: "难受", emoji: "🐹", season: "盛夏", motion: "wave", floats: ["🐹", "🐭", "🏠", "💭", "🌙"], copy: "七月没有什么大事，工作依旧安安稳稳。家里来了新成员，一只睡鼠。它越狱以后把家弄得一团糟，很多珍贵的纪念品都被破坏了。这几个月，花枝鼠也把温馨的出租屋弄得不成样子。学位证书甚至也被睡鼠咬坏了。那一刻我很难受。从这以后我一直问自己，我真的还爱养动物吗。下班以后，我好像更想休息。心情很差。" },
-                { name: "巅峰", emoji: "🏆", season: "盛夏", motion: "peak", floats: ["🏆", "💰", "✨", "🌟", "🚀"], copy: "八月，存款到了自己定下的目标。心情大好，事业也特别顺利，顺利到我想把这个月封成这一年的巅峰。只是偶尔看见被弄乱的出租屋，还是很难受。我下定决心，年末搬家。" },
-                { name: "认清自我", emoji: "🧭", season: "初秋", motion: "compass", floats: ["🧭", "🍂", "🏯", "🍃"], copy: "九月平平无奇，去了北京。这个月的事让我更认清自己，也知道自己想要什么。" },
-                { name: "复杂", emoji: "🍂", season: "深秋", motion: "leaf", floats: ["🍂", "🍁", "💰", "🥂", "🧣"], copy: "十月，存款突破了自己定下的新目标，可喜可贺。这个月也涨薪了，我很开心，我的能力得到了认可。我有了一个约定。还回了黑龙江，当了伴郎，见到大学的玩伴。心情很复杂。" },
+                { name: "崩塌", mood: 1, moment: "收到裁员通知，开始四处面试。", emoji: "💔", season: "深冬", motion: "storm", floats: ["💔", "⛈️", "📉", "🌧️", "🖤"], copy: "悲痛的一月，裁员通知到了。公司即将倒闭，只留最低成本运转。整个人生像一下子塌掉。我到处找自己错在哪，为什么被裁，为什么被抛弃，是不是真的不配这个市场。这个月只剩下对自己的质疑，和疯狂准备面试。失败我可以接受，但我一定要从失败里站起来。" },
+                { name: "崩溃", mood: 1, moment: "过完年入职，月底就辞了职。", emoji: "🧧", season: "春节", motion: "snow", floats: ["🧧", "❄️", "🏮", "🥟", "🎆"], copy: "带着失业的沉重回到故乡过年。在家的每一天都很累，像完成任务一样把日子过完，也会想起小时候不好的经历。我其实很不想回家。过完年去了新工作，并不满意，月底就辞了。我讨厌这种恶意压榨。加班我可以接受，无效的加班我坚决拒绝。至今还讨厌那个老板的一句话：必须两周只放一天假，要不心都散了。拜托，我也是需要生活的。" },
+                { name: "裂缝中的阳光", mood: 4, moment: "拿到了一份满意的 offer。", emoji: "🌱", season: "初春", motion: "bloom", floats: ["🌸", "🌱", "✨", "🌷", "🍀"], copy: "三月，我收到一份满意的 offer，薪水涨了很多。老板听了我的经历，特别欣赏我。这家公司给了很大的自由。我们一起做出一个非常稳定的项目。我成长很大，认知也抬高了很多。" },
+                { name: "心情低落", mood: 2, moment: "去了成都，心里五味杂陈。", emoji: "🌧️", season: "清明", motion: "rain", floats: ["🌧️", "☔", "🐼", "💧", "🌫️"], copy: "四月，我去了成都旅游。这一趟并不那么开心，心情五味杂陈。还好工作比较顺利。" },
+                { name: "绝望", mood: 1, moment: "和好朋友吵了一架。", emoji: "🥀", season: "暮春", motion: "heart", floats: ["🥀", "💔", "🌧️", "😔"], copy: "五月，我和一个很好的伙计吵了起来。后来有好转。这个月整体平平无奇。" },
+                { name: "解放", mood: 4, moment: "工作顺利，心里也轻松了些。", emoji: "☀️", season: "初夏", motion: "sun", floats: ["☀️", "🌊", "✨", "🍋", "🪁"], copy: "六月，工作比较顺利。情感上也松了下来。我自己也在认真把事情做好。" },
+                { name: "难受", mood: 2, moment: "睡鼠越狱，咬坏了好多珍贵的纪念品。", emoji: "🐹", season: "盛夏", motion: "wave", floats: ["🐹", "🐭", "🏠", "💭", "🌙"], copy: "七月没有什么大事，工作依旧安安稳稳。家里来了新成员，一只睡鼠。它越狱以后把家弄得一团糟，很多珍贵的纪念品都被破坏了。这几个月，花枝鼠也把温馨的出租屋弄得不成样子。学位证书甚至也被睡鼠咬坏了。那一刻我很难受。从这以后我一直问自己，我真的还爱养动物吗。下班以后，我好像更想休息。心情很差。" },
+                { name: "巅峰", mood: 5, moment: "存款达标，工作也特别顺利。", emoji: "🏆", season: "盛夏", motion: "peak", floats: ["🏆", "💰", "✨", "🌟", "🚀"], copy: "八月，存款到了自己定下的目标。心情大好，事业也特别顺利，顺利到我想把这个月封成这一年的巅峰。只是偶尔看见被弄乱的出租屋，还是很难受。我下定决心，年末搬家。" },
+                { name: "认清自我", mood: 3, moment: "去了北京，更清楚自己想要什么了。", emoji: "🧭", season: "初秋", motion: "compass", floats: ["🧭", "🍂", "🏯", "🍃"], copy: "九月平平无奇，去了北京。这个月的事让我更认清自己，也知道自己想要什么。" },
+                { name: "复杂", mood: 3, moment: "涨了薪，回黑龙江当了伴郎。", emoji: "🍂", season: "深秋", motion: "leaf", floats: ["🍂", "🍁", "💰", "🥂", "🧣"], copy: "十月，存款突破了自己定下的新目标，可喜可贺。这个月也涨薪了，我很开心，我的能力得到了认可。我有了一个约定。还回了黑龙江，当了伴郎，见到大学的玩伴。心情很复杂。" },
                 {
-                    name: "难安", emoji: "🐾", season: "初冬",
+                    name: "难安", mood: 1, moment: "和我的杰米女孩告别了。", emoji: "🐾", season: "初冬",
                     copy: "十一月去了马来西亚，到了吉隆坡。收入也又高了一截。按理说人该松一点。可租房子这件事一直悬着，我还是很焦虑。更重的是，家里的宠物一个接一个离开我。这个月，我的杰米女孩也永远离开了我。她是我的家人，失去她对我的打击很大。旅行是真的，钱也是真的，它们填不满那些空出来的位置。",
                     memorial: {
                         photo: "jamie.webp", alt: "杰米站在白色垫料上，两只前爪捧着食物。",
@@ -2477,8 +2483,8 @@
                     }
                 },
                 {
-                    name: "归属", emoji: "🎆", season: "年末", motion: "fire", floats: ["🤝", "🎇", "✨", "✈️", "🌟"],
-                    copy: "我主要负责维护 Apache IoTDB 和 Apache TsFile。十二月，我终于在开源社区找到了属于自己的位置，真的特别开心！\n\n" +
+                    name: "归属", mood: 5, moment: "加入了 Apache，在开源社区找到了自己的位置。", emoji: "🎆", season: "年末", logo: "apache-oak.svg",
+                    copy: "今年最大的成绩是加入了 Apache！我主要负责维护 Apache IoTDB 和 Apache TsFile。十二月，我终于在开源社区找到了属于自己的位置，真的特别开心！\n\n" +
                         "十二月底，我去吉隆坡跨年了。期待新的一年！"
                 }
             ],
@@ -2501,12 +2507,11 @@
             before: "一月收到裁员通知，我翻来覆去地想，到底是我哪里做得不好？",
             after: "十二月，真想告诉一月的自己，我在开源社区找到了自己的位置。",
             rites: [
-                { k: "存款", e: "💰", t: "八月到了自己定下的目标。十月又突破了新的一档。钱，这一次是为自己留下来的。" },
-                { k: "工作", e: "💼", t: "三月拿到满意的 offer，薪水涨了很多。做出一个稳定的项目，十月又涨了薪。" },
-                { k: "出国", e: "✈️", t: "十一月去了吉隆坡。脚第一次迈出自己熟悉的地方，这一趟是给自己的。" },
-                { k: "心理素质", e: "🌊", t: "裁员、压榨，都接住了。心没有散。比年初稳，也比年初硬。" },
-                { k: "戒烟", e: "🚭", t: "烟戒掉了。少了一件消耗自己的事，这一口留给以后。" },
-                { k: "开源社区", e: "🤝", t: "今年我加入了 Apache-Taipei，主要负责维护 Apache IoTDB 和 Apache TsFile。" }
+                { k: "工作", e: "💼", t: "三月拿到满意的 offer，十月涨薪。" },
+                { k: "存款", e: "💰", t: "八月攒够了目标金额，十月又完成了新目标。" },
+                { k: "出国", e: "✈️", t: "十一月去了吉隆坡，十二月底又去跨年了。" },
+                { k: "心态", e: "🌊", t: "年初还在怀疑自己，现在心里踏实多了。" },
+                { k: "戒烟", e: "🚭", t: "今年，我把烟戒了。" }
             ],
             next: [
                 { k: "睡觉", e: "🌙", bits: ["😴", "🛏️", "✨"], t: "正常地睡。把夜里还给自己。" },
@@ -2514,8 +2519,6 @@
                 { k: "事业", e: "☀️", bits: ["💼", "📈", "🏆"], t: "事业更加稳定。站稳了，再往前。" },
                 { k: "心理素质", e: "🌊", bits: ["💪", "🪨", "🌿"], t: "比今年更强。事情来的时候，心还站得住。" }
             ],
-            pulse: [24, 22, 30, 38, 46, 34, 52, 58, 63, 70, 24, 88],
-            pulseWords: ["崩塌", "崩溃", "阳光", "低落", "绝望", "解放", "难受", "巅峰", "认清", "复杂", "难安", "归属"],
             finaleTitle: "救赎不是被等来的",
             finale: "再见，2026。你好，2027！"
         };
@@ -2766,6 +2769,13 @@
                 photo.src = month.memorial.photo;
                 figure.querySelector("strong").textContent = month.memorial.goodbye;
                 figure.querySelector("figcaption p").textContent = month.memorial.wish;
+            } else if (month.logo) {
+                const visual = page.querySelector(".month-visual");
+                visual.classList.add("apache-art");
+                const logo = new Image();
+                logo.src = month.logo;
+                logo.alt = "";
+                visual.replaceChildren(logo);
             } else {
                 page.querySelector(".month-visual").dataset.motion = month.motion || "sparkle";
                 page.querySelector(".hero-emoji").textContent = month.emoji || "✨";
@@ -2779,6 +2789,7 @@
 
         function markMonth(i) {
             monthCursor = i;
+            trendPoints.forEach((point, n) => point.classList.toggle("current", n === i));
             document.querySelectorAll("#months .glass").forEach((el) => {
                 const on = Number(el.dataset.i) === i;
                 el.classList.toggle("on", on);
@@ -2827,8 +2838,6 @@
             showMonth(i);
             chapters[monthChapter].scrollTop = 0;
         }
-
-        showMonth(0);
 
         document.getElementById("podium").innerHTML = YEAR.games.map((game, i) => `
             <article class="game-card ${i === 0 ? "is-first" : i === 1 ? "is-second" : "is-third"}" aria-label="${game.place}：${game.name}">
@@ -2982,7 +2991,6 @@
                     <span class="rite-orbit"></span>
                     <span class="rite-emo">${rite.e}</span>
                 </span>
-                <small>0${i + 1}</small>
                 <strong>${rite.k}</strong>
                 <span class="slot">${rite.t}</span>
                 <em class="rite-status">STANDBY</em>
@@ -3179,13 +3187,13 @@
         });
 
         const pulse = document.getElementById("pulse");
-        const width = 760;
-        const height = 230;
+        const { width, height } = pulse.viewBox.baseVal;
         const pad = 28;
-        const step = (width - pad * 2) / (YEAR.pulse.length - 1);
-        const points = YEAR.pulse.map((value, i) => [
-            pad + step * i,
-            height - pad - (value / 100) * (height - pad * 2)
+        const step = width / YEAR.months.length;
+        // The five levels show relative lows and highs from the monthly entries.
+        const points = YEAR.months.map((month, i) => [
+            step * (i + .5),
+            height - pad - (month.mood - 1) / 4 * (height - pad * 2)
         ]);
         let d = `M ${points[0][0]} ${points[0][1]}`;
         for (let i = 1; i < points.length; i += 1) {
@@ -3193,6 +3201,26 @@
             d += ` C ${mid} ${points[i - 1][1]}, ${mid} ${points[i][1]}, ${points[i][0]} ${points[i][1]}`;
         }
         const area = `${d} L ${points.at(-1)[0]} ${height - 8} L ${points[0][0]} ${height - 8} Z`;
+        const monthTrend = document.getElementById("month-trend");
+        const dots = points.map(([x, y]) => `<path class="mood-dot" d="M ${x} ${y} h0"/>`).join("");
+        monthTrend.innerHTML = `
+            <defs>
+                <linearGradient id="trend-fill" x1="0" y1="0" x2="0" y2="1">
+                    <stop stop-color="#13835a" stop-opacity=".16"/>
+                    <stop offset="1" stop-color="#13835a" stop-opacity="0"/>
+                </linearGradient>
+            </defs>
+            <path d="${area}" fill="url(#trend-fill)"/>
+            <path class="trend-line" d="${d}"/>
+            ${dots}
+        `;
+        const monthAxis = YEAR.months.map((_, i) => `<span>${i + 1}</span>`).join("");
+        for (const chart of [monthTrend, pulse]) {
+            chart.insertAdjacentHTML("afterend", `<div class="month-axis" aria-hidden="true">${monthAxis}</div>`);
+        }
+        const trendPoints = monthTrend.querySelectorAll(".mood-dot");
+        showMonth(0);
+
         pulse.innerHTML = `
             <defs>
                 <linearGradient id="pulse-ink">
@@ -3212,18 +3240,18 @@
             <path d="${area}" fill="url(#greenFill)" stroke="none"></path>
             <path id="line" d="${d}"></path>
             <path class="pulse-ink" d="${d}" clip-path="url(#pulse-elapsed)"></path>
-            ${points.map(([x, y]) => `<circle class="pulse-point" cx="${x}" cy="${y}" r="4"></circle>`).join("")}
+            ${dots}
             <g class="pulse-focus">
                 <line class="pulse-guide" x2="0"></line>
-                <circle class="pulse-ring" r="12"></circle>
-                <circle class="pulse-nib" r="4"></circle>
+                <path class="pulse-ring" d="M0 0h0"></path>
+                <path class="pulse-nib" d="M0 0h0"></path>
             </g>
         `;
         const pulseMonths = document.getElementById("pulse-months");
         const pulseReadout = document.getElementById("pulse-readout");
-        pulseMonths.innerHTML = YEAR.pulseWords.map((word, i) => `
+        pulseMonths.innerHTML = YEAR.months.map((month, i) => `
             <button type="button" data-i="${i}">
-                <span>${i + 1}月</span><strong>${word}</strong>
+                <span>${i + 1}月</span><strong>${month.name}</strong>
             </button>
         `).join("");
 
@@ -3252,7 +3280,8 @@
             if (i === selectedPulse) return;
             const first = selectedPulse < 0;
             selectedPulse = i;
-            pulseReadout.innerHTML = `<span>${i + 1}月</span> <strong>${YEAR.pulseWords[i]}</strong> <span>${YEAR.pulse[i]} / 100</span>`;
+            const month = YEAR.months[i];
+            pulseReadout.innerHTML = `<span>${i + 1}月</span> <strong>${month.name}</strong> <span>${month.moment}</span>`;
             pulseMonths.querySelectorAll("button").forEach((button, n) => {
                 button.setAttribute("aria-pressed", String(n === i));
             });
@@ -3272,21 +3301,23 @@
             }
             pulseFrame = requestAnimationFrame(travel);
         }
-        pulse.addEventListener("click", event => {
-            const bounds = pulse.getBoundingClientRect();
-            const x = (event.clientX - bounds.left) * width / bounds.width;
-            selectPulse(Math.max(0, Math.min(points.length - 1, Math.round((x - pad) / step))));
-        });
+        function monthAtPoint(event) {
+            const bounds = event.currentTarget.getBoundingClientRect();
+            const fraction = (event.clientX - bounds.left) / bounds.width;
+            return Math.max(0, Math.min(points.length - 1, Math.floor(fraction * points.length)));
+        }
+        monthTrend.addEventListener("click", event => openMonth(monthAtPoint(event)));
+        pulse.addEventListener("click", event => selectPulse(monthAtPoint(event)));
         pulseMonths.addEventListener("click", event => {
             const button = event.target.closest("button");
             if (button) selectPulse(Number(button.dataset.i));
         });
-        selectPulse(0);
+        selectPulse(points.length - 1);
 
         const contents = document.getElementById("contents");
         const counter = document.getElementById("chapter-counter");
         const readingProgress = document.querySelector(".reading-progress");
-        const chapterNames = { "十二月": "十二个月", "六处": "六件事" };
+        const chapterNames = { "十二月": "十二个月", "六处": "年度成绩", "心跳": "心情走向" };
 
         chapters.forEach((chapter, i) => {
             const name = chapterNames[chapter.dataset.name] || chapter.dataset.name;
