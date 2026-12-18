@@ -244,9 +244,10 @@
 .milestone-copy .eyebrow { margin-bottom: 10px; font: 600 16px/1.4 var(--sans); }
 .milestone-copy h2 { margin-bottom: 14px; font: 700 clamp(32px, 4.2vw, 58px)/1.2 var(--serif); }
 .milestone-copy h2 span { color: #a73526; font-family: Georgia, serif; }
+.milestone-copy .slot span { white-space: nowrap; }
 .milestones-intro .button { margin-top: 18px; gap: 10px; background: var(--ink-strong); color: #fff; }
 .milestones-intro .button:hover { background: var(--accent-strong); }
-.chapter[data-name="六处"] .rites { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.chapter[data-name="六处"] .rites { gap: 12px; }
 .rite-stage { border-radius: 0; overflow: visible; }
 .chapter[data-name="六处"] .rite, .chapter[data-name="六处"] .rite.on {
     display: grid;
@@ -267,7 +268,7 @@
 .rite-orb::before { background: #edf6eb; box-shadow: none; }
 .chapter[data-name="六处"] .rite-emo { font-size: 25px; }
 .rite strong { margin: 0 0 6px; font-size: 22px; }
-.rite .slot { display: block; color: var(--ink); font-size: 15px; line-height: 1.7; }
+.rite .slot { display: block; color: var(--ink); font-size: 15px; line-height: 1.7; text-wrap: balance; }
 .rite-charge { left: 22px; right: 22px; bottom: 13px; height: 2px; }
 .rite-status,.rite-mark { display: none; }
 .chapter[data-name="六处"] .rite.on .rite-sheen::after,
@@ -321,10 +322,11 @@ svg.pulse { width: 100%; height: clamp(168px, 27vh, 270px); cursor: crosshair; }
 .goal strong { font-size: 23px; }
 .goal-copy { font-weight: 450; line-height: 1.65; }
 
-@media (max-width: 900px) {
+@media (min-width: 1240px) {
     .chapter[data-name="六处"] .rites { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-    .chapter[data-name="六处"] .rite { grid-column: span 2; }
-    .chapter[data-name="六处"] .rite:nth-last-child(-n+2) { grid-column: span 3; }
+}
+
+@media (max-width: 900px) {
     .pulse-readout span:last-child { flex-basis: 100%; min-height: 3.2em; }
     .chapter .city-sheet { grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr); gap: 24px; }
     .city-sheet h2 { font-size: 36px; }
