@@ -244,6 +244,7 @@
 .milestone-copy .eyebrow { margin-bottom: 10px; font: 600 16px/1.4 var(--sans); }
 .milestone-copy h2 { margin-bottom: 14px; font: 700 clamp(32px, 4.2vw, 58px)/1.2 var(--serif); }
 .milestone-copy h2 span { color: #a73526; font-family: Georgia, serif; }
+.milestone-copy .slot span { white-space: nowrap; }
 .milestones-intro .button { margin-top: 18px; gap: 10px; background: var(--ink-strong); color: #fff; }
 .milestones-intro .button:hover { background: var(--accent-strong); }
 .chapter[data-name="六处"] .rites { gap: 12px; }
