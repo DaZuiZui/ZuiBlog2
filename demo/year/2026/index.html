@@ -2153,7 +2153,7 @@
             </button>
             <button class="contents-toggle" id="contents-toggle" type="button" aria-haspopup="dialog" aria-controls="contents">
                 <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h.01" /><path d="M3 12h.01" /><path d="M3 19h.01" /><path d="M8 5h13" /><path d="M8 12h13" /><path d="M8 19h13" /></svg>
-                目录 <span id="chapter-counter">01 / 11</span>
+                目录 <span id="chapter-counter">01 / 12</span>
             </button>
         </div>
         <div class="reading-progress" aria-hidden="true"></div>
@@ -2170,16 +2170,10 @@
 
     <main id="deck">
         <section class="chapter is-on" data-name="序章" data-scene="cover" id="cover">
-            <div class="cover-scene" aria-hidden="true">
-                <picture class="cover-image">
-                    <source media="(max-width: 640px) and (orientation: portrait)" srcset="cover-mobile.webp">
-                    <img class="cover-photo" src="cover.webp" width="1536" height="1024" alt="" fetchpriority="high">
-                </picture>
-                <picture class="tower-reflection">
-                    <source media="(max-width: 640px) and (orientation: portrait)" srcset="tower-light-mobile.webp">
-                    <img class="cover-photo" src="tower-light.webp" width="1536" height="1024" alt="">
-                </picture>
-            </div>
+            <picture class="cover-scene">
+                <source media="(max-width: 640px) and (orientation: portrait)" srcset="cover-mobile.webp">
+                <img class="cover-photo" src="cover.webp" width="1920" height="1280" alt="" fetchpriority="high">
+            </picture>
             <div class="sheet cover">
                 <div>
                     <p class="eyebrow">2026 年度总结 <span lang="en">Year in Review</span></p>
@@ -2190,7 +2184,6 @@
                     </div>
                 </div>
             </div>
-            <p class="cover-credit"><span>吉隆坡</span><span lang="en">Kuala Lumpur</span></p>
         </section>
 
         <section class="chapter" data-name="主题" data-scene="theme">
@@ -2206,7 +2199,6 @@
                 <div class="numbers-heading">
                     <p class="eyebrow">2026 <span lang="en">/ Looking back</span></p>
                     <h2>先给这一年<br><em>四个数字</em></h2>
-                    <p class="numbers-place">吉隆坡 <span lang="en">Kuala Lumpur</span></p>
                 </div>
             </header>
             <div class="sheet">
@@ -2269,6 +2261,19 @@
             </div>
         </section>
 
+        <section class="chapter" data-name="年度单曲" data-scene="songs">
+            <div class="sheet song-sheet">
+                <div class="record" aria-hidden="true">
+                    <div class="record-sleeve" id="record-title"></div>
+                </div>
+                <div>
+                    <p class="eyebrow" lang="en">Songs of the year</p>
+                    <h2>年度单曲</h2>
+                    <ol class="song-list" id="songs"></ol>
+                </div>
+            </div>
+        </section>
+
         <section class="chapter" data-name="六处" data-scene="milestones">
             <div class="sheet">
                 <div class="milestones-intro">
@@ -2300,6 +2305,13 @@
             </div>
         </section>
 
+        <section class="chapter" data-name="年终感悟" data-scene="lessons">
+            <div class="sheet lesson-sheet">
+                <h2>这一年，<span>我学会了什么</span></h2>
+                <div class="lesson-lines" id="lessons"></div>
+            </div>
+        </section>
+
         <section class="chapter" data-name="明年" data-scene="goals">
             <div class="sheet">
                 <p class="eyebrow">2027</p>
@@ -2323,7 +2335,7 @@
                     <img hidden class="finale-portrait" src="jamie-by-the-sea.jpg" width="896" height="1200" alt="杰米背着小书包来到日落的海边，遇见小伙伴，最后望向镜头。三格字幕依次是「人，我到吱星啦」「这里有很多小伙伴」「我会照顾好自己的，你也要照顾好自己哦」。">
                 </div>
                 <button class="again" id="again" type="button">再看一遍</button>
-                <p class="photo-source">封面摄影 <a href="https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_(49171985716).jpg">James Kerwin · The Twins SE Asia 2019</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 已裁切、压缩并添加光影</p>
+                <p class="photo-source">图片来自 Unsplash · <a href="https://images.unsplash.com/photo-1762457189347-9061d9687390">山林晨雾</a> · <a href="https://images.unsplash.com/photo-1771970998418-d4265e3e78ea">海边落日</a></p>
             </div>
         </section>
     </main>
@@ -2432,6 +2444,7 @@
                 { place: "第二名", mark: "is-word", logo: "../../../image/games/rust-logo.png", name: "Rust", tag: "生存", line: "这一年的第二名。" },
                 { place: "第三名", mark: "is-word", logo: "../../../image/games/cs-logo.png", name: "CS:GO", tag: "射击", line: "这一年的第三名。" }
             ],
+            songs: ["小酒窝", "江南", "One Day"],
             rites: [
                 { k: "工作", e: "💼", t: "三月拿到满意的 offer，十月涨薪。" },
                 { k: "存款", e: "💰", t: "八月攒够了目标金额，十月又完成了新目标。" },
@@ -2439,6 +2452,12 @@
                 { k: "心态", e: "🌊", t: "年初经历波折，现在心里踏实多了。" },
                 { k: "戒烟", e: "🚭", t: "今年，我把烟戒了。" },
                 { k: "开源", e: "📩", t: "十二月，受邀加入 Apache SeaTunnel。" }
+            ],
+            lessons: [
+                "工作可以重新找，身体要自己照顾好。",
+                "有些关系需要沟通，有些离别只能接受。",
+                "原来一个人也可以去很远的地方。",
+                "原来我比自己想象中更能扛事。"
             ],
             next: [
                 { k: "睡觉", e: "🌙", bits: ["😴", "🛏️", "✨"], t: "正常地睡。把夜里还给自己。" },
@@ -2472,6 +2491,9 @@
         title.innerHTML = `<span class="cover-line"><span>${YEAR.title}</span></span>`;
         document.getElementById("cover-sub").textContent = YEAR.subtitle;
         document.getElementById("lines").innerHTML = YEAR.lines.map((line) => `<p>${line}</p>`).join("");
+        document.getElementById("record-title").textContent = YEAR.title;
+        document.getElementById("songs").innerHTML = YEAR.songs.map(song => `<li>${song}</li>`).join("");
+        document.getElementById("lessons").innerHTML = YEAR.lessons.map(line => `<p>${line.replace("，", "，<wbr>")}</p>`).join("");
         const finaleTitle = document.getElementById("finale-title");
         finaleTitle.textContent = YEAR.finaleTitle;
         document.getElementById("finale-copy").textContent = YEAR.finale;
@@ -2609,9 +2631,9 @@
             try { sessionStorage.setItem(readKey, JSON.stringify([...readMonths])); } catch { /* Keep the in-memory progress. */ }
         }
 
-        function monthEndVisible() {
+        function endVisible(element) {
             const viewport = deck.getBoundingClientRect();
-            const { bottom } = currentMonthText.getBoundingClientRect();
+            const { bottom } = element.getBoundingClientRect();
             return bottom > viewport.top && bottom <= viewport.bottom + 1;
         }
 
@@ -2623,7 +2645,7 @@
         }
 
         function recordMonthEnd() {
-            if (index === monthChapter && !deck.dataset.turn && !document.hidden && !contents.open && monthEndVisible()) {
+            if (index === monthChapter && !deck.dataset.turn && !document.hidden && !contents.open && endVisible(currentMonthText)) {
                 markMonthRead();
             }
         }
@@ -3417,8 +3439,9 @@
             if (deck.dataset.turn || contents.open) return null;
             const chapter = chapters[index];
             const atEdge = direction < 0 ? chapter.scrollTop <= 1 :
-                chapter.scrollTop + chapter.clientHeight >= chapter.scrollHeight - 1;
-            if (index === monthChapter && direction > 0 && (atEdge || monthEndVisible())) {
+                chapter.scrollTop + chapter.clientHeight >= chapter.scrollHeight - 1 ||
+                (chapter.dataset.scene === "milestones" && endVisible(riteStage));
+            if (index === monthChapter && direction > 0 && (atEdge || endVisible(currentMonthText))) {
                 recordMonthEnd();
                 if (readMonths.has(monthCursor)) {
                     const next = followingMonth();

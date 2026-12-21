@@ -79,9 +79,9 @@
     [data-scene="numbers"] .is-on .stat b {
         animation: number-roll 360ms calc(140ms + var(--order, 0) * 36ms) ease-out backwards;
     }
-    :is(.stat, .goal):nth-child(2) { --order: 1; }
-    :is(.stat, .goal):nth-child(3) { --order: 2; }
-    :is(.stat, .goal):nth-child(4) { --order: 3; }
+    :is(.stat, .goal, .lesson-lines p):nth-child(2) { --order: 1; }
+    :is(.stat, .goal, .lesson-lines p):nth-child(3) { --order: 2; }
+    :is(.stat, .goal, .lesson-lines p):nth-child(4) { --order: 3; }
     @keyframes number-roll {
         from { transform: translateY(calc(var(--direction) * .85em)); opacity: .2; }
         to { transform: none; opacity: 1; }
@@ -121,6 +121,13 @@
         clip-path: polygon(0 var(--shoulder), 34% var(--shoulder), 34% var(--near),
             66% var(--near), 66% var(--crest), 100% var(--crest), 100% var(--far), 0 var(--far));
     }
+    [data-scene="songs"] .is-on .record::before {
+        animation: record-slide 470ms 130ms ease-out backwards;
+    }
+    @keyframes record-slide {
+        from { transform: translateX(-55%); }
+        to { transform: none; }
+    }
     [data-scene="milestones"] > .is-on {
         --step: calc(var(--direction) * var(--edge-depth) / 4);
         clip-path: polygon(0 var(--crest), 20% var(--crest),
@@ -140,6 +147,9 @@
     @keyframes pulse-expand {
         from { clip-path: inset(45% 0 round 8px); }
         to { clip-path: inset(0 round 8px); }
+    }
+    [data-scene="lessons"] .is-on .lesson-lines p {
+        animation: cover-caption-in 320ms calc(110ms + var(--order, 0) * 60ms) ease-out backwards;
     }
 
     /* Open each goal from its year marker; the icons retain their tap animation. */

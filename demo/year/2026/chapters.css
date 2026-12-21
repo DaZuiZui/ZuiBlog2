@@ -104,6 +104,58 @@
 .game-card.is-first p { color: #dce9e3; }
 .game-card.is-first .tag { color: #b1e995; }
 
+/* Songs of the year */
+.chapter[data-scene="songs"], .chapter[data-scene="lessons"] {
+    padding-block: 24px max(24px, env(safe-area-inset-bottom));
+}
+.chapter .song-sheet {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: clamp(32px, 7vw, 96px);
+    align-items: center;
+    width: min(1020px, 100%);
+}
+.record {
+    position: relative;
+    aspect-ratio: 1.55;
+    width: min(100%, 82dvh);
+    justify-self: center;
+}
+.record::before {
+    content: "";
+    position: absolute;
+    inset: 2% 0 2% auto;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, var(--bg) 1.2%, #213d34 1.4% 2%, #ecaf62 2.2% 17%, #ffd28b 17.2% 18%, #15372a 18.2% 22%, transparent 22.3%),
+        repeating-radial-gradient(circle, #0003 0 1px, #fff1 1px 2px, transparent 2px 4px),
+        conic-gradient(from 25deg, #101915, #53615d 32deg, #111916 61deg, #0b100e 102deg, #49554e 130deg, #101915 169deg);
+    box-shadow: inset 0 0 0 4px #151d18, 0 10px 22px #14261e30;
+}
+.record-sleeve {
+    position: relative;
+    display: flex;
+    align-items: end;
+    height: 100%;
+    aspect-ratio: 1;
+    padding: 4%;
+    /* Photo: https://unsplash.com/photos/YUBDaZMrV4g */
+    background: linear-gradient(transparent 58%, #081f19db), url("song-cover.webp") center / cover;
+    box-shadow: inset 0 0 0 1px #fff4, 3px 9px 22px #14261e38;
+    color: #fffef3;
+    font: 700 clamp(18px, 2.2vw, 32px)/1.2 var(--serif);
+}
+.song-list { list-style: decimal-leading-zero inside; }
+.song-list li {
+    border-top: 1px solid var(--line);
+    padding-block: clamp(12px, 2vh, 22px);
+    font: 650 clamp(24px, 2.6vw, 36px)/1.3 var(--serif);
+    color: var(--ink-strong);
+}
+.song-list li::marker { font: 500 15px var(--mono); color: var(--muted); }
+.song-list li:first-child, .song-list li:first-child::marker { color: var(--accent-strong); }
+
 /* The month picker and the full chart share the same curve. */
 #month-trend {
     display: block;
@@ -130,6 +182,7 @@
 }
 
 /* Annual highlight */
+.chapter[data-scene="milestones"] { padding-block: 20px max(20px, env(safe-area-inset-bottom)); }
 .apache-art {
     display: grid;
     place-items: center;
@@ -164,7 +217,15 @@
 .milestones-intro .button { margin-top: 18px; gap: 10px; background: var(--ink-strong); color: #fff; }
 .milestones-intro .button:hover { background: var(--accent-strong); }
 .chapter[data-name="六处"] .rites { gap: 12px; }
-.rite-stage { border-radius: 0; overflow: visible; }
+.rite-stage {
+    /* Keep the expanding ring out of the scroll range, with room for card tilt and focus. */
+    border-radius: 0;
+    overflow: clip;
+    overflow-clip-margin: 20px;
+}
+@supports not (overflow-clip-margin: 20px) {
+    .rite:focus-visible { outline-offset: -4px; }
+}
 .chapter[data-name="六处"] .rite, .chapter[data-name="六处"] .rite.on {
     display: grid;
     min-width: 0;
@@ -218,6 +279,38 @@ svg.pulse { width: 100%; height: clamp(168px, 27vh, 270px); cursor: crosshair; }
 .pulse-months button[aria-pressed="true"], .pulse-months button[aria-pressed="true"] strong { color: #123b25; }
 .pulse-months button:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
 
+/* Reflections */
+.chapter .lesson-sheet {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: clamp(24px, 5vw, 72px);
+    align-items: center;
+    width: min(1050px, 100%);
+}
+.lesson-sheet h2 {
+    margin: 0;
+    font: 700 clamp(32px, 4.1vw, 56px)/1.35 var(--serif);
+}
+.lesson-sheet h2 span { display: block; }
+.lesson-sheet h2::before {
+    content: "";
+    display: block;
+    width: 2em;
+    height: 1em;
+    margin-bottom: .55em;
+    border-radius: 2em 2em 0 0;
+    background: linear-gradient(#e59854, #ffdc91);
+}
+.lesson-lines p {
+    padding-block: clamp(14px, 2.8vh, 28px);
+    font: 550 clamp(18px, 2.1vw, 28px)/1.65 var(--serif);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+}
+.lesson-lines p + p { border-top: 1px solid var(--line); }
+.lesson-lines p:last-child { color: var(--accent-strong); font-weight: 700; }
+
 /* Next year */
 .next-goals { gap: 12px; }
 .goal {
@@ -251,6 +344,24 @@ svg.pulse { width: 100%; height: clamp(168px, 27vh, 270px); cursor: crosshair; }
     .game-card h3 { font-size: 23px; }
     .pulse-months { grid-template-columns: repeat(6,minmax(0,1fr)); }
     .next-goals { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
+@media (max-width: 520px), (max-width: 640px) and (min-height: 480px) {
+    .chapter .song-sheet, .chapter .lesson-sheet { grid-template-columns: 1fr; gap: 28px; }
+    .record { width: min(94%, 47dvh); }
+    .song-sheet h2 { margin-bottom: 16px; }
+    .song-list li { padding-block: 12px; }
+    .lesson-sheet h2 { font-size: clamp(26px, 7.6vw, 36px); }
+    .lesson-sheet h2 span { display: inline; }
+    .lesson-lines p { padding-block: 14px; font-size: clamp(18px, 5.3vw, 22px); }
+}
+
+@media (min-width: 521px) and (max-height: 420px) {
+    .chapter[data-scene="songs"], .chapter[data-scene="lessons"] { padding-block: 12px max(12px, env(safe-area-inset-bottom)); }
+    .song-sheet h2 { margin-bottom: 10px; }
+    .song-list li, .lesson-lines p { padding-block: 8px; }
+    .lesson-sheet h2 { font-size: 29px; }
+    .lesson-lines p { font-size: 16px; }
 }
 
 @media (max-width: 640px) {

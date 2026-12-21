@@ -110,17 +110,16 @@ h2 { margin-bottom: 22px; font-size: 44px; line-height: 1.18; }
 .chapter:nth-of-type(even) { background-color: #f0f4ed; }
 
 #cover {
-    isolation: isolate; padding-top: 62px; padding-bottom: max(18px, env(safe-area-inset-bottom));
+    isolation: isolate; padding-top: 62px; padding-bottom: max(clamp(48px, 10dvh, 112px), env(safe-area-inset-bottom));
     background: #1a3028;
 }
-.cover-scene, .cover-image, .tower-reflection, #cover::after { position: absolute; inset: 0; pointer-events: none; }
+.cover-scene, #cover::after { position: absolute; inset: 0; pointer-events: none; }
 .cover-scene { z-index: -2; }
-.tower-reflection { display: none; }
-.cover-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.cover-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
 #cover::after {
     content: ""; z-index: -1;
-    background: linear-gradient(90deg, #0c211ded 0%, #0e211caa 30%, #0b19131a 67%),
-                linear-gradient(0deg, #10251bd9, transparent 42%);
+    background: linear-gradient(45deg, #0b211ac9, transparent 55%),
+                linear-gradient(0deg, #0c211bb3, transparent 53%);
 }
 #cover .cover { display: block; margin-bottom: 0; }
 #cover .eyebrow { margin-bottom: 18px; color: #cef5a9; font-size: 12px; }
@@ -140,31 +139,13 @@ h2 { margin-bottom: 22px; font-size: 44px; line-height: 1.18; }
 }
 #ignite:hover { background: #e2fac0; }
 #ignite span { font-size: 19px; }
-.cover-credit {
-    align-self: flex-end; margin-top: clamp(18px, 5vh, 52px);
-    display: flex; align-items: baseline; gap: 8px; color: #fffff4; font-size: 12px; font-weight: 650;
-}
-.cover-credit span[lang] { font: 11px var(--mono); }
-.cover-credit::before { content: ""; display: inline-block; align-self: center; width: 20px; height: 1px; background: currentColor; }
-
 @media (prefers-reduced-motion: no-preference) {
-    #cover.play .tower-reflection {
-        display: block;
-        mask-image: linear-gradient(176deg, transparent 34%, #0006 42%, black 50%, #0009 57%, transparent 67%);
-        mask-size: 100% 330%;
-        mask-repeat: no-repeat;
-        animation: tower-light-rise 2.4s .1s cubic-bezier(.25,.12,.2,1) both;
-    }
     #cover.play .cover-line > span {
         animation: title-arrive .68s cubic-bezier(.18,.72,.22,1) both;
     }
     #cover.play .cover-line:nth-child(2) > span { animation-delay: .1s; }
     #cover.play .cover .sub { animation: cover-caption-in .6s .18s ease-out backwards; }
     #cover.play #ignite svg { animation: cover-arrow-in .55s .4s ease-out backwards; }
-}
-@keyframes tower-light-rise {
-    from { mask-position: 50% 0%; }
-    to { mask-position: 50% 100%; }
 }
 @keyframes title-arrive {
     from { clip-path: inset(0 0 60%); transform: translateY(.22em); opacity: .5; }
@@ -190,19 +171,14 @@ h2 { margin-bottom: 22px; font-size: 44px; line-height: 1.18; }
     display: flex; align-items: flex-end; align-self: stretch; flex: none;
     min-height: clamp(250px, 39dvh, 460px);
     padding: 34px var(--gutter) 32px;
-    background: linear-gradient(90deg, #0b2623ed, #102b2680 38%, transparent 70%),
+    background: linear-gradient(90deg, #0b2623ed, #102b2699 max(38%, 215px), transparent max(70%, 360px)),
                 linear-gradient(0deg, #0c211eb3, transparent 36%),
-                #263f43 url("cover.webp") center 2% / cover;
+                #263f43 url("cover.webp") center 46% / cover;
 }
-.numbers-heading { position: relative; width: min(1120px, 100%); margin: 0 auto; }
+.numbers-heading { width: min(1120px, 100%); margin: 0 auto; }
 .numbers-heading .eyebrow { color: #f1f4e7; margin-bottom: 14px; }
 .numbers-heading h2 { margin: 0; color: #fffdf3; font: 700 56px/1.13 var(--serif); }
 .numbers-heading em { color: #d3efa8; font-style: normal; }
-.numbers-place {
-    position: absolute; right: 0; bottom: 0; display: flex; align-items: baseline; gap: 8px;
-    color: white; font-size: 13px; text-shadow: 0 1px 4px #14291f;
-}
-.numbers-place span { font: 11px var(--mono); }
 .chapter[data-name="回望"] .sheet {
     width: min(1120px, calc(100% - 2 * var(--gutter))); margin-block: auto;
     padding-block: 38px max(38px, env(safe-area-inset-bottom));
@@ -459,22 +435,19 @@ body[data-months-pending] .month-directory-note {
     #rail { grid-template-columns: 1fr 1fr; }
     #rail button { gap: 10px; }
     .chapter, .chapter.is-on { padding-block: 48px; }
-    #cover { padding-top: 48px; padding-bottom: max(13px, env(safe-area-inset-bottom)); }
-    #cover::after { background: linear-gradient(0deg, #092219f7, #11231ec9 33%, #17271d30 73%, #1b2c2112); }
+    #cover { padding-top: 48px; padding-bottom: max(56px, env(safe-area-inset-bottom)); }
+    #cover::after { background: linear-gradient(0deg, #092219e6, #11231eab 30%, transparent 68%); }
     #cover .eyebrow { margin-bottom: 10px; font-size: 10px; }
     #cover h1 { font-size: 48px; }
     .cover .sub { font-size: 15px; margin-top: 12px; line-height: 1.72; }
     .hero-actions { margin-top: 17px; }
-    .cover-credit { margin-top: 24px; font-size: 11px; }
-    .cover-credit span[lang] { font-size: 10px; }
     h2, .month-head h2 { font-size: 31px; }
     .chapter[data-name="主题"] { padding-block: 30px 38px; }
     .chapter[data-name="主题"] .sheet { display: block; }
     .lines p { font-size: 23px; }
-    .numbers-cover { min-height: 210px; padding-block: 24px; background-position: center, center, 57% 42%; }
+    .numbers-cover { min-height: 210px; padding-block: 24px; }
     .numbers-heading h2 { font-size: 38px; }
     .numbers-heading .eyebrow { margin-bottom: 10px; }
-    .numbers-place { position: static; margin-top: 16px; font-size: 12px; }
     .chapter[data-name="回望"] .sheet { padding-block: 20px max(24px, env(safe-area-inset-bottom)); }
     .stat { padding: 16px 12px 7px; }
     .stat:nth-child(even) { padding-right: 0; }
@@ -527,12 +500,12 @@ body[data-months-pending] .month-directory-note {
 @media (max-height: 500px) and (orientation: landscape) {
     :root { --bar-height: 48px; }
     #cover { min-height: 0; padding-block: 24px; }
+    #cover::after { background: linear-gradient(55deg, #0b211aef, #10251b8c 38%, transparent 66%); }
     #cover h1 { font-size: 34px; }
     #cover h1 .cover-line { display: inline; }
     #cover .eyebrow { margin-bottom: 6px; }
     .cover .sub { margin-top: 6px; font-size: 14px; }
     .hero-actions { margin-top: 12px; }
-    .cover-credit { margin-top: 12px; }
     .month-head .eyebrow { margin-bottom: 4px; }
     .month-picker { margin-block: 8px; }
     .months .glass { min-height: 44px; padding-block: 2px; }
