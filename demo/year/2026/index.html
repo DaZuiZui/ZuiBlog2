@@ -835,55 +835,6 @@
             animation: streak-across 680ms ease forwards;
         }
 
-        .wipe {
-            position: relative;
-            height: min(440px, 58vh);
-            overflow: hidden;
-            border: 1px solid var(--line);
-            border-radius: var(--radius);
-            box-shadow: var(--shadow);
-            --cut: 48%;
-        }
-
-        .pane {
-            position: absolute;
-            inset: 0;
-            display: grid;
-            align-content: end;
-            padding: 28px;
-        }
-
-        .pane h3 {
-            margin-bottom: 8px;
-            color: var(--ink-strong);
-            font-size: clamp(32px, 4vw, 52px);
-            font-weight: 800;
-            letter-spacing: -0.05em;
-        }
-
-        .pane-before {
-            background:
-                linear-gradient(160deg, rgba(139, 160, 151, 0.28), transparent 60%),
-                #f7faf7;
-        }
-
-        .pane-after {
-            background:
-                radial-gradient(80% 70% at 80% 10%, rgba(24, 189, 120, 0.34), transparent 58%),
-                linear-gradient(180deg, #f3fff8, #dff8ea);
-            clip-path: inset(0 0 0 var(--cut));
-        }
-
-        .wipe input {
-            position: absolute;
-            left: 6%;
-            right: 6%;
-            bottom: 16px;
-            width: 88%;
-            accent-color: var(--accent);
-            z-index: 2;
-        }
-
         .rite {
             text-align: left;
             padding: 18px 16px;
@@ -2147,7 +2098,6 @@
                 justify-content: center;
             }
             .rail button span { display: none; }
-            .wipe { height: 360px; }
             h1 { font-size: clamp(40px, 12vw, 64px); }
         }
 
@@ -2319,27 +2269,6 @@
             </div>
         </section>
 
-        <section class="chapter" data-name="裂与光" data-scene="before-after">
-            <div class="sheet">
-                <p class="eyebrow">Before / after</p>
-                <h2>把后来拖过来</h2>
-                <div class="wipe" id="wipe">
-                    <div class="pane pane-before" aria-hidden="true">
-                        <h3>曾经</h3>
-                    </div>
-                    <div class="pane pane-after" aria-hidden="true">
-                        <h3>后来</h3>
-                    </div>
-                    <input id="wipe-range" type="range" min="0" max="100" value="48" aria-label="在曾经和后来之间拖动">
-                    <span class="wipe-handle" aria-hidden="true">↔</span>
-                </div>
-                <div class="wipe-notes">
-                    <p><strong>曾经</strong><span id="before-copy"></span></p>
-                    <p><strong>后来</strong><span id="after-copy"></span></p>
-                </div>
-            </div>
-        </section>
-
         <section class="chapter" data-name="六处" data-scene="milestones">
             <div class="sheet">
                 <div class="milestones-intro">
@@ -2503,8 +2432,6 @@
                 { place: "第二名", mark: "is-word", logo: "../../../image/games/rust-logo.png", name: "Rust", tag: "生存", line: "这一年的第二名。" },
                 { place: "第三名", mark: "is-word", logo: "../../../image/games/cs-logo.png", name: "CS:GO", tag: "射击", line: "这一年的第三名。" }
             ],
-            before: "一月收到裁员通知，我一度反复追问自己哪里做得不够。",
-            after: "十二月，真想告诉一月的自己，我在开源社区找到了自己的位置。",
             rites: [
                 { k: "工作", e: "💼", t: "三月拿到满意的 offer，十月涨薪。" },
                 { k: "存款", e: "💰", t: "八月攒够了目标金额，十月又完成了新目标。" },
@@ -2545,8 +2472,6 @@
         title.innerHTML = `<span class="cover-line"><span>${YEAR.title}</span></span>`;
         document.getElementById("cover-sub").textContent = YEAR.subtitle;
         document.getElementById("lines").innerHTML = YEAR.lines.map((line) => `<p>${line}</p>`).join("");
-        document.getElementById("before-copy").textContent = YEAR.before;
-        document.getElementById("after-copy").textContent = YEAR.after;
         const finaleTitle = document.getElementById("finale-title");
         finaleTitle.textContent = YEAR.finaleTitle;
         document.getElementById("finale-copy").textContent = YEAR.finale;
@@ -3583,16 +3508,6 @@
                 chapter.scrollBy(0, direction * step);
             }
         });
-
-        const range = document.getElementById("wipe-range");
-        const wipe = document.getElementById("wipe");
-        const paintWipe = () => {
-            wipe.style.setProperty("--cut", `${range.value}%`);
-            wipe.style.setProperty("--fraction", Number(range.value) / 100);
-            range.setAttribute("aria-valuetext", `曾经 ${range.value}%，后来 ${100 - range.value}%`);
-        };
-        range.addEventListener("input", paintWipe);
-        paintWipe();
 
         document.getElementById("ignite").addEventListener("click", () => {
             burst(document.getElementById("ignite").getBoundingClientRect());

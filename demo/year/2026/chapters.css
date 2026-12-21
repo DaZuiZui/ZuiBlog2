@@ -104,90 +104,6 @@
 .game-card.is-first p { color: #dce9e3; }
 .game-card.is-first .tag { color: #b1e995; }
 
-/* The comparison keeps the complete original captions below the drag surface. */
-.wipe {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 2.75;
-    min-height: 175px;
-    border-radius: 8px;
-    border: 0;
-    box-shadow: none;
-    isolation: isolate;
-}
-.pane { padding: 24px; align-content: start; }
-.pane h3 { margin: 0; font-size: 42px; line-height: 1.2; letter-spacing: 0; }
-.pane-before {
-    background:
-        repeating-linear-gradient(115deg, transparent 0 14px, #ffffff0b 14px 15px),
-        #25303a;
-}
-.pane-before h3 { color: #f2f1f1; }
-.pane-after {
-    text-align: right;
-    background:
-        repeating-linear-gradient(65deg, transparent 0 14px, #ffeab330 14px 15px),
-        #b4e996;
-}
-.pane-after h3 { color: #143b29; }
-.wipe::after {
-    content: "";
-    position: absolute;
-    inset: 0 auto 0 var(--cut);
-    width: 2px;
-    transform: translateX(-50%);
-    background: #fff;
-    pointer-events: none;
-}
-.wipe input {
-    left: 0;
-    top: 50%;
-    right: auto;
-    bottom: auto;
-    width: 100%;
-    height: 48px;
-    margin: 0;
-    transform: translateY(-50%);
-    appearance: none;
-    -webkit-appearance: none;
-    background: transparent;
-    cursor: ew-resize;
-    touch-action: pan-y;
-}
-.wipe input::-webkit-slider-runnable-track { background: transparent; }
-.wipe input::-moz-range-track { background: transparent; }
-.wipe input::-webkit-slider-thumb {
-    width: 46px;
-    height: 46px;
-    appearance: none;
-    -webkit-appearance: none;
-    border: 1px solid #193c32;
-    border-radius: 50%;
-    background: #fff;
-}
-.wipe input::-moz-range-thumb {
-    width: 44px;
-    height: 44px;
-    border: 1px solid #193c32;
-    border-radius: 50%;
-    background: #fff;
-}
-.wipe-handle {
-    position: absolute;
-    z-index: 3;
-    left: calc(23px + (100% - 46px) * var(--fraction));
-    top: 50%;
-    width: 46px;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    color: #193c32;
-    font: 700 18px var(--sans);
-    pointer-events: none;
-}
-.wipe-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; }
-.wipe-notes p { display: grid; align-content: start; gap: 5px; font-size: 16px; line-height: 1.75; }
-.wipe-notes strong { color: var(--accent-strong); }
-
 /* The month picker and the full chart share the same curve. */
 #month-trend {
     display: block;
@@ -361,10 +277,6 @@ svg.pulse { width: 100%; height: clamp(168px, 27vh, 270px); cursor: crosshair; }
     .game-logo-plate { margin-bottom: 12px; padding: 8px; }
     .game-rank { margin-bottom: 10px; font-size: 11px; }
     .game-card p { font-size: 14px; }
-    .pane { padding: 16px; }
-    .pane h3 { font-size: 30px; }
-    .wipe-notes { grid-template-columns: 1fr; gap: 12px; }
-    .wipe-notes p { grid-template-columns: auto 1fr; gap: 14px; font-size: 15px; }
     .chapter[data-name="六处"] .rites { grid-template-columns: 1fr; gap: 8px; }
     .chapter[data-name="六处"] .rite:nth-child(n) {
         grid-column: auto;

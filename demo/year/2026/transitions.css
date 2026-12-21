@@ -121,18 +121,6 @@
         clip-path: polygon(0 var(--shoulder), 34% var(--shoulder), 34% var(--near),
             66% var(--near), 66% var(--crest), 100% var(--crest), 100% var(--far), 0 var(--far));
     }
-    [data-scene="before-after"] > .is-on {
-        clip-path: polygon(0 var(--shoulder), 42% var(--shoulder), 52% var(--near),
-            48% var(--crest), 59% var(--shoulder), 100% var(--shoulder), 100% var(--far), 0 var(--far));
-    }
-    [data-scene="before-after"] .is-on .wipe-notes > p {
-        animation: contrast-caption 360ms 160ms ease-out backwards;
-    }
-    [data-scene="before-after"] .is-on .wipe-notes > p + p { --caption-sign: -1; }
-    @keyframes contrast-caption {
-        from { transform: translateY(calc(var(--direction) * var(--caption-sign, 1) * 1.6em)); opacity: .25; }
-        to { transform: none; opacity: 1; }
-    }
     [data-scene="milestones"] > .is-on {
         --step: calc(var(--direction) * var(--edge-depth) / 4);
         clip-path: polygon(0 var(--crest), 20% var(--crest),
