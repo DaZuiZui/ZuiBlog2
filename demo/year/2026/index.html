@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#fcfdf9">
-    <title>2026 年度总结 · 我成为人生的救赎</title>
+    <title>2026 年度总结 · 2026，向光而行</title>
     <style>
         :root {
             --bg: #eff9ef;
@@ -2233,7 +2233,7 @@
             <div class="sheet cover">
                 <div>
                     <p class="eyebrow">2026 年度总结 <span lang="en">Year in Review</span></p>
-                    <h1 id="cover-title">我成为人生的救赎</h1>
+                    <h1 id="cover-title">2026，向光而行</h1>
                     <p class="sub" id="cover-sub"></p>
                     <div class="hero-actions">
                         <button class="button button-primary" id="ignite" type="button">开始这一年 <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg></button>
@@ -2450,12 +2450,12 @@
            改下面这一段就够了。界面和动效不用动。
            ========================================================= */
         const YEAR = {
-            title: "我成为人生的救赎",
-            subtitle: "失败我可以接受，但我一定要从失败里站起来。",
+            title: "2026，向光而行",
+            subtitle: "这一年，我一步一步走出自己的新方向。",
             lines: [
-                "没有人会从远处走来。",
-                "所以这一年，我自己走了回来。",
-                "我成为人生的救赎。"
+                "认真生活，答案自然会出现。",
+                "这一年，我把每一步都走成了成长。",
+                "2026，向光而行。"
             ],
             stats: [
                 { n: 1, unit: "份", label: "满意的 offer", copy: "一月收到裁员通知。三月，我找到了满意的工作，后来和同事一起做出了一个很稳定的项目。", month: 3 },
@@ -2520,7 +2520,7 @@
                 { k: "事业", e: "☀️", bits: ["💼", "📈", "🏆"], t: "事业更加稳定。站稳了，再往前。" },
                 { k: "心理素质", e: "🌊", bits: ["💪", "🪨", "🌿"], t: "比今年更强。事情来的时候，心还站得住。" }
             ],
-            finaleTitle: "救赎不是被等来的",
+            finaleTitle: "继续向前，答案正在路上",
             finale: "再见，2026。你好，2027！"
         };
 
@@ -2543,24 +2543,13 @@
         let audioCtx = null;
 
         const title = document.getElementById("cover-title");
-        const mark = "救赎";
-        if (YEAR.title === "我成为人生的救赎") {
-            title.innerHTML = '<span class="cover-line"><span>我成为</span></span><span class="cover-line"><span>人生的<span class="accent-word">救赎</span></span></span>';
-        } else if (YEAR.title.endsWith(mark)) {
-            title.innerHTML = `${YEAR.title.slice(0, -mark.length)}<span class="accent-word">${mark}</span>`;
-        } else {
-            title.textContent = YEAR.title;
-        }
+        title.innerHTML = `<span class="cover-line"><span>${YEAR.title}</span></span>`;
         document.getElementById("cover-sub").textContent = YEAR.subtitle;
         document.getElementById("lines").innerHTML = YEAR.lines.map((line) => `<p>${line}</p>`).join("");
         document.getElementById("before-copy").textContent = YEAR.before;
         document.getElementById("after-copy").textContent = YEAR.after;
         const finaleTitle = document.getElementById("finale-title");
-        if (YEAR.finaleTitle.includes("救赎")) {
-            finaleTitle.innerHTML = YEAR.finaleTitle.replace("救赎", `<span class="accent-word">救赎</span>`);
-        } else {
-            finaleTitle.textContent = YEAR.finaleTitle;
-        }
+        finaleTitle.textContent = YEAR.finaleTitle;
         document.getElementById("finale-copy").textContent = YEAR.finale;
 
         const stats = document.getElementById("stats");
