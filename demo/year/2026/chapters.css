@@ -130,6 +130,7 @@
 }
 
 /* Annual highlight */
+.chapter[data-scene="milestones"] { padding-block: 20px max(20px, env(safe-area-inset-bottom)); }
 .apache-art {
     display: grid;
     place-items: center;
@@ -164,7 +165,15 @@
 .milestones-intro .button { margin-top: 18px; gap: 10px; background: var(--ink-strong); color: #fff; }
 .milestones-intro .button:hover { background: var(--accent-strong); }
 .chapter[data-name="六处"] .rites { gap: 12px; }
-.rite-stage { border-radius: 0; overflow: visible; }
+.rite-stage {
+    /* Keep the expanding ring out of the scroll range, with room for card tilt and focus. */
+    border-radius: 0;
+    overflow: clip;
+    overflow-clip-margin: 20px;
+}
+@supports not (overflow-clip-margin: 20px) {
+    .rite:focus-visible { outline-offset: -4px; }
+}
 .chapter[data-name="六处"] .rite, .chapter[data-name="六处"] .rite.on {
     display: grid;
     min-width: 0;

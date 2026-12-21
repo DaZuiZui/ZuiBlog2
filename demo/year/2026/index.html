@@ -2609,9 +2609,9 @@
             try { sessionStorage.setItem(readKey, JSON.stringify([...readMonths])); } catch { /* Keep the in-memory progress. */ }
         }
 
-        function monthEndVisible() {
+        function endVisible(element) {
             const viewport = deck.getBoundingClientRect();
-            const { bottom } = currentMonthText.getBoundingClientRect();
+            const { bottom } = element.getBoundingClientRect();
             return bottom > viewport.top && bottom <= viewport.bottom + 1;
         }
 
@@ -2623,7 +2623,7 @@
         }
 
         function recordMonthEnd() {
-            if (index === monthChapter && !deck.dataset.turn && !document.hidden && !contents.open && monthEndVisible()) {
+            if (index === monthChapter && !deck.dataset.turn && !document.hidden && !contents.open && endVisible(currentMonthText)) {
                 markMonthRead();
             }
         }
@@ -3417,8 +3417,9 @@
             if (deck.dataset.turn || contents.open) return null;
             const chapter = chapters[index];
             const atEdge = direction < 0 ? chapter.scrollTop <= 1 :
-                chapter.scrollTop + chapter.clientHeight >= chapter.scrollHeight - 1;
-            if (index === monthChapter && direction > 0 && (atEdge || monthEndVisible())) {
+                chapter.scrollTop + chapter.clientHeight >= chapter.scrollHeight - 1 ||
+                (chapter.dataset.scene === "milestones" && endVisible(riteStage));
+            if (index === monthChapter && direction > 0 && (atEdge || endVisible(currentMonthText))) {
                 recordMonthEnd();
                 if (readMonths.has(monthCursor)) {
                     const next = followingMonth();
