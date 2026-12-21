@@ -2153,7 +2153,7 @@
             </button>
             <button class="contents-toggle" id="contents-toggle" type="button" aria-haspopup="dialog" aria-controls="contents">
                 <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h.01" /><path d="M3 12h.01" /><path d="M3 19h.01" /><path d="M8 5h13" /><path d="M8 12h13" /><path d="M8 19h13" /></svg>
-                目录 <span id="chapter-counter">01 / 11</span>
+                目录 <span id="chapter-counter">01 / 12</span>
             </button>
         </div>
         <div class="reading-progress" aria-hidden="true"></div>
@@ -2269,6 +2269,19 @@
             </div>
         </section>
 
+        <section class="chapter" data-name="年度单曲" data-scene="songs">
+            <div class="sheet song-sheet">
+                <div class="record" aria-hidden="true">
+                    <div class="record-sleeve" id="record-title"></div>
+                </div>
+                <div>
+                    <p class="eyebrow" lang="en">Songs of the year</p>
+                    <h2>年度单曲</h2>
+                    <ol class="song-list" id="songs"></ol>
+                </div>
+            </div>
+        </section>
+
         <section class="chapter" data-name="六处" data-scene="milestones">
             <div class="sheet">
                 <div class="milestones-intro">
@@ -2297,6 +2310,13 @@
                     <svg class="pulse" viewBox="0 0 760 230" id="pulse" preserveAspectRatio="none" role="img" aria-label="十二个月的情绪曲线"></svg>
                     <div class="pulse-months" id="pulse-months" role="group" aria-label="选择月份查看心情"></div>
                 </div>
+            </div>
+        </section>
+
+        <section class="chapter" data-name="年终感悟" data-scene="lessons">
+            <div class="sheet lesson-sheet">
+                <h2>这一年，<span>我学会了什么</span></h2>
+                <div class="lesson-lines" id="lessons"></div>
             </div>
         </section>
 
@@ -2432,6 +2452,7 @@
                 { place: "第二名", mark: "is-word", logo: "../../../image/games/rust-logo.png", name: "Rust", tag: "生存", line: "这一年的第二名。" },
                 { place: "第三名", mark: "is-word", logo: "../../../image/games/cs-logo.png", name: "CS:GO", tag: "射击", line: "这一年的第三名。" }
             ],
+            songs: ["小酒窝", "江南", "One Day"],
             rites: [
                 { k: "工作", e: "💼", t: "三月拿到满意的 offer，十月涨薪。" },
                 { k: "存款", e: "💰", t: "八月攒够了目标金额，十月又完成了新目标。" },
@@ -2439,6 +2460,12 @@
                 { k: "心态", e: "🌊", t: "年初经历波折，现在心里踏实多了。" },
                 { k: "戒烟", e: "🚭", t: "今年，我把烟戒了。" },
                 { k: "开源", e: "📩", t: "十二月，受邀加入 Apache SeaTunnel。" }
+            ],
+            lessons: [
+                "工作可以重新找，身体要自己照顾好。",
+                "有些关系需要沟通，有些离别只能接受。",
+                "原来一个人也可以去很远的地方。",
+                "原来我比自己想象中更能扛事。"
             ],
             next: [
                 { k: "睡觉", e: "🌙", bits: ["😴", "🛏️", "✨"], t: "正常地睡。把夜里还给自己。" },
@@ -2472,6 +2499,9 @@
         title.innerHTML = `<span class="cover-line"><span>${YEAR.title}</span></span>`;
         document.getElementById("cover-sub").textContent = YEAR.subtitle;
         document.getElementById("lines").innerHTML = YEAR.lines.map((line) => `<p>${line}</p>`).join("");
+        document.getElementById("record-title").textContent = YEAR.title;
+        document.getElementById("songs").innerHTML = YEAR.songs.map(song => `<li>${song}</li>`).join("");
+        document.getElementById("lessons").innerHTML = YEAR.lessons.map(line => `<p>${line.replace("，", "，<wbr>")}</p>`).join("");
         const finaleTitle = document.getElementById("finale-title");
         finaleTitle.textContent = YEAR.finaleTitle;
         document.getElementById("finale-copy").textContent = YEAR.finale;
