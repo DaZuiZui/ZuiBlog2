@@ -140,7 +140,8 @@
     height: 100%;
     aspect-ratio: 1;
     padding: 4%;
-    background: linear-gradient(transparent 48%, #081f19e6), url("cover.webp") 70% top / cover;
+    /* Photo: https://unsplash.com/photos/YUBDaZMrV4g */
+    background: linear-gradient(transparent 58%, #081f19db), url("song-cover.webp") center / cover;
     box-shadow: inset 0 0 0 1px #fff4, 3px 9px 22px #14261e38;
     color: #fffef3;
     font: 700 clamp(18px, 2.2vw, 32px)/1.2 var(--serif);
