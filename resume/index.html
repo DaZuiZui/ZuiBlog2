@@ -24,7 +24,7 @@
     <title>Bryan Yang（DaZuiZui）｜Apache SeaTunnel Committer · 全栈工程师</title>
     <meta name="description" content="Bryan Yang（DaZuiZui）的个人简历。Apache SeaTunnel Committer、ZuiOJ 创作者，专注于分布式数据管道、时序数据库与前端基础设施。含 OpenDAL、IoTDB、Spring、Vue.js 等项目的代码与测试记录。">
     <meta name="author" content="Bryan Yang">
-    <meta name="theme-color" content="#f8f9fd">
+    <meta name="theme-color" content="#eff9ef">
     <link rel="canonical" href="https://dazui.dev/resume/">
     <link rel="me" href="https://github.com/DaZuiZui">
     <meta property="og:type" content="profile">
@@ -34,7 +34,7 @@
     <meta property="og:description" content="ZuiOJ 创作者，Apache-Taipei 与 Vue Vine 团队成员。分布式数据处理、存储引擎与前端框架的工程实践。">
     <meta property="og:image" content="https://dazui.dev/resume/assets/victoria-harbour.png">
     <meta property="og:image:alt" content="维多利亚港落日下的红帆船与香港天际线">
-    <link rel="stylesheet" href="styles.css?v=8">
+    <link rel="stylesheet" href="styles.css?v=9">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -72,241 +72,414 @@
     </script>
 </head>
 <body>
-    <div class="resume-shell">
-        <nav class="toolbar" aria-label="简历操作">
-            <a class="back" href="../"><span aria-hidden="true">←</span> ZuiBlog</a>
-            <button id="copy-email" type="button" aria-label="复制邮箱">
-                <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
-                <span>复制邮箱</span>
-            </button>
-            <button id="print-resume" type="button" aria-label="打印或导出 PDF">
-                <svg aria-hidden="true"><use href="#icon-file"></use></svg>
-                <span>导出 PDF</span>
-            </button>
-            <button id="toggle-theme" type="button" aria-label="切换深浅主题">
-                <svg class="moon-icon" aria-hidden="true"><use href="#icon-moon"></use></svg>
-                <svg class="sun-icon" aria-hidden="true"><use href="#icon-sun"></use></svg>
-            </button>
-        </nav>
-        <img class="cover" src="assets/victoria-harbour.png" alt="" width="1836" height="360">
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
 
-        <main id="bryan-yang">
-            <header class="intro">
-                <h1>Bryan Yang</h1>
-                <p class="role"><a href="https://github.com/DaZuiZui">Apache SeaTunnel Committer</a> <span>全栈工程师</span></p>
-                <p class="bio">我是 <a href="https://github.com/DaZuiZui/ZuiOJ">ZuiOJ</a> 创作者、<a href="https://github.com/opensource4you">Apache-Taipei</a> 与 <a href="https://github.com/vue-vine">Vue Vine</a> 团队成员。我在 Apache SeaTunnel 设计分布式任务的故障恢复机制，在 IoTDB 开发时序分析函数，也为 Vue.js 编译器和运行时贡献代码。</p>
+    <div class="resume-shell">
+        <aside class="profile-column" aria-label="个人资料">
+            <div class="avatar-wrap">
+                <img
+                    class="avatar"
+                    src="assets/avatar.jpg"
+                    alt="Bryan Yang"
+                    width="160"
+                    height="160"
+                >
+                <span class="availability" title="在职，暂不考虑新的机会">Employed</span>
+            </div>
+
+            <div class="identity-mobile">
+                <p class="hello">👋 Hi, I'm <strong>Bryan Yang</strong></p>
+                <h1>全栈开发者，<br><span>也是开源创作者。</span></h1>
+            </div>
+
+            <nav class="contact-list" aria-label="联系方式">
+                <a href="mailto:bryanyang0225@gmail.com">
+                    <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+                    <span>bryanyang0225@gmail.com</span>
+                </a>
+                <a href="https://github.com/DaZuiZui" target="_blank" rel="noreferrer">
+                    <svg aria-hidden="true"><use href="#icon-github"></use></svg>
+                    <span>DaZuiZui</span>
+                </a>
+                <a href="https://dazui.dev/" target="_blank" rel="noreferrer">
+                    <svg aria-hidden="true"><use href="#icon-globe"></use></svg>
+                    <span>ZuiBlog</span>
+                </a>
+                <span>
+                    <svg aria-hidden="true"><use href="#icon-map"></use></svg>
+                    <span>Hong Kong · 香港</span>
+                </span>
+            </nav>
+
+            <section class="side-section">
+                <h2 class="pill-title">Focus</h2>
+                <div class="tag-cloud">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>Vue</span>
+                    <span>TypeScript</span>
+                    <span>Open Source</span>
+                    <span>AI Coding</span>
+                </div>
+            </section>
+
+            <section class="side-section">
+                <h2 class="pill-title">Communities</h2>
+                <div class="community-list">
+                    <a href="https://github.com/vue-vine" target="_blank" rel="noreferrer">
+                        <span class="community-logo"><img src="assets/logos/vue-vine.png" alt="Vue Vine logo"></span>
+                        <span><strong>Vue Vine</strong></span>
+                    </a>
+                    <a href="https://github.com/vuejs/core" target="_blank" rel="noreferrer">
+                        <span class="community-logo"><img src="assets/logos/vue.svg" alt="Vue.js logo"></span>
+                        <span><strong>Vue.js</strong></span>
+                    </a>
+                    <a href="https://github.com/apache/iotdb" target="_blank" rel="noreferrer">
+                        <span class="community-logo"><img src="assets/logos/iotdb.svg" alt="Apache IoTDB logo"></span>
+                        <span><strong>Apache IoTDB</strong></span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="side-section stats-section" aria-label="GitHub 数据">
+                <h2 class="pill-title">GitHub</h2>
+                <div class="mini-stats">
+                    <div><strong>376</strong><span>外部 PR</span></div>
+                    <div><strong>60</strong><span>外部仓库</span></div>
+                    <div><strong>284</strong><span>Apache PR</span></div>
+                </div>
+            </section>
+        </aside>
+
+        <main class="resume-content" id="bryan-yang">
+            <header class="intro reveal">
+                <p class="hello">👋 Hi, I'm <strong>Bryan Yang</strong></p>
+                <h1>全栈开发者，<br><span>也是开源创作者。</span></h1>
+                <div class="intro-copy">
+                    <p>我是 <strong>Apache SeaTunnel Committer</strong>、<a href="https://github.com/DaZuiZui/ZuiOJ">ZuiOJ</a> 创作者，也是 <a href="https://github.com/opensource4you">Apache-Taipei</a> 与 <a href="https://github.com/vue-vine">Vue Vine</a> 团队成员。主要使用 <strong>Java / Spring Boot</strong> 和 <strong>Vue / TypeScript</strong> 开发全栈应用。</p>
+                    <p>我在 Apache SeaTunnel 设计分布式任务的故障恢复机制，在 IoTDB 开发时序分析函数，也为 Vue.js 编译器和运行时贡献代码。</p>
+                </div>
+                <div class="intro-badges">
+                    <span><i></i>Currently employed</span>
+                    <span>Not considering new opportunities</span>
+                </div>
             </header>
 
-            <aside class="profile" aria-label="个人资料">
-                <img class="avatar" src="assets/avatar.jpg" alt="Bryan Yang 的 GitHub 头像" width="152" height="152">
-                <address>
-                    <a href="https://github.com/DaZuiZui" rel="me"><svg aria-hidden="true"><use href="#icon-github"></use></svg>@DaZuiZui</a>
-                    <a href="mailto:bryanyang0225@gmail.com"><svg aria-hidden="true"><use href="#icon-mail"></use></svg>bryanyang0225@gmail.com</a>
-                    <a href="https://dazui.dev/"><svg aria-hidden="true"><use href="#icon-globe"></use></svg>dazui.dev</a>
-                    <span><svg aria-hidden="true"><use href="#icon-map"></use></svg>香港 · Hong Kong</span>
-                </address>
-                <p class="availability">在职，暂不考虑新机会</p>
-                <nav class="contents" aria-label="简历目录">
-                    <a href="#updates">代表贡献</a>
-                    <a href="#projects">更多开源项目</a>
-                    <a href="#experience">开发经历</a>
-                    <a href="#skills">技术栈与语言</a>
-                </nav>
-            </aside>
+            <section class="resume-section reveal" id="updates">
+                <h2 class="pill-title">Highlights</h2>
+                <div class="highlight-list">
+                    <a class="highlight-item" href="#seatunnel">
+                        <span class="highlight-icon"><img src="../open-source/seatunnel.png" alt=""></span>
+                        <span>
+                            <strong>Apache SeaTunnel</strong>
+                            <small>为 Zeta 引擎隔离过期的取消指令，保护故障恢复后的任务</small>
+                        </span>
+                        <b aria-hidden="true">↗</b>
+                    </a>
+                    <a class="highlight-item" href="#opendal">
+                        <span class="highlight-icon"><img src="assets/logos/opendal.svg" alt=""></span>
+                        <span>
+                            <strong>Apache OpenDAL</strong>
+                            <small>WebDAV 列出 100 个文件时，后端请求从 102 次降至 2 次</small>
+                        </span>
+                        <b aria-hidden="true">↗</b>
+                    </a>
+                    <a class="highlight-item" href="#iotdb">
+                        <span class="highlight-icon"><img src="assets/logos/iotdb.svg" alt=""></span>
+                        <span>
+                            <strong>Apache IoTDB</strong>
+                            <small>实现 FFT 表函数，用 SQL 对多列时序数据做频谱分析</small>
+                        </span>
+                        <b aria-hidden="true">↗</b>
+                    </a>
+                    <a class="highlight-item" href="#spring-amqp">
+                        <span class="highlight-icon"><img src="assets/logos/spring.png" alt=""></span>
+                        <span>
+                            <strong>Spring AMQP</strong>
+                            <small>连续模拟 20 次发送失败，滞留请求从 20 个降至 0 个</small>
+                        </span>
+                        <b aria-hidden="true">↗</b>
+                    </a>
+                </div>
+            </section>
 
-            <div class="body-copy">
-                <dl class="stats" aria-label="截至 2026 年 12 月 29 日向外部公开仓库提交的 Pull Request">
-                    <div><dt>外部 PR</dt><dd>376</dd></div>
-                    <div><dt>外部仓库</dt><dd>60</dd></div>
-                    <div><dt>Apache PR</dt><dd>284</dd></div>
-                    <div><dt>Apache 仓库</dt><dd>18</dd></div>
-                </dl>
+            <section class="resume-section reveal" id="projects">
+                <div class="section-heading-row">
+                    <h2 class="pill-title">Projects</h2>
+                    <a href="https://github.com/search?q=author%3ADaZuiZui+is%3Apr+is%3Apublic+-user%3ADaZuiZui&amp;type=pullrequests" target="_blank" rel="noreferrer">Open-source work ↗</a>
+                </div>
 
-                <section id="updates">
-                    <div class="heading">
-                        <h2>代表贡献</h2>
-                        <a href="https://github.com/search?q=author%3ADaZuiZui+is%3Apr+is%3Apublic+-user%3ADaZuiZui&amp;type=pullrequests">全部外部 PR <span aria-hidden="true">↗</span></a>
-                    </div>
-                    <article id="seatunnel">
-                        <img src="../open-source/seatunnel.png" width="44" height="44" alt="">
-                        <h3>Apache SeaTunnel</h3>
+                <div class="project-grid">
+                    <article class="project-card featured-project project-card-wide" id="seatunnel">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="../open-source/seatunnel.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/seatunnel" target="_blank" rel="noreferrer">Apache SeaTunnel</a> <span class="public-badge">Public</span></h3>
                         <p>为 Zeta 引擎的取消指令绑定执行 ID，防止延迟到达的旧指令误停已恢复的任务。让 Disruptor 在消费结束时清除记录引用，解决了 1,024 个槽位的测试队列排空后仍持有 <strong>16 MiB</strong> 行数据的问题。</p>
-                        <div class="sources">
-                            <a href="https://github.com/apache/seatunnel/pull/14374">任务恢复 #14374</a>
-                            <a href="https://github.com/apache/seatunnel/pull/14423">内存回收 #14423</a>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <a href="https://github.com/apache/seatunnel/pull/14374" title="任务恢复 #14374" aria-label="Apache SeaTunnel 任务恢复 #14374">#14374</a>
+                            <a href="https://github.com/apache/seatunnel/pull/14423" title="内存回收 #14423" aria-label="Apache SeaTunnel 内存回收 #14423">#14423</a>
                         </div>
                     </article>
-                    <article id="opendal">
-                        <img src="assets/logos/opendal.svg" width="44" height="44" alt="">
-                        <h3>Apache OpenDAL</h3>
+                    <article class="project-card" id="opendal">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/opendal.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/opendal" target="_blank" rel="noreferrer">Apache OpenDAL</a> <span class="public-badge">Public</span></h3>
                         <p>让 WebDAV 复用目录列表中的文件元数据。在 Garage 上列出 100 个文件时，后端请求从 <strong>102 次降至 2 次</strong>，响应内容逐字节一致。拆分 Rust 的 URL 解析逻辑，让固定使用 memory 后端的 Wasm 测试模块体积缩小 <strong>23.4%</strong>。</p>
-                        <div class="sources">
-                            <a href="https://github.com/apache/opendal/pull/10436">WebDAV #10436</a>
-                            <a href="https://github.com/apache/opendal/pull/10507">Wasm #10507</a>
-                            <a href="https://github.com/apache/opendal/pull/10451">Java 写入校验 #10451</a>
+                        <div class="project-meta">
+                            <span><i class="language-dot rust"></i>Rust</span>
+                            <a href="https://github.com/apache/opendal/pull/10436" title="WebDAV #10436" aria-label="Apache OpenDAL WebDAV #10436">#10436</a>
+                            <a href="https://github.com/apache/opendal/pull/10507" title="Wasm #10507" aria-label="Apache OpenDAL Wasm #10507">#10507</a>
+                            <a href="https://github.com/apache/opendal/pull/10451" title="Java 写入校验 #10451" aria-label="Apache OpenDAL Java 写入校验 #10451">#10451</a>
                         </div>
                     </article>
-                    <article id="iotdb">
-                        <img src="assets/logos/iotdb.svg" width="44" height="44" alt="">
-                        <h3>Apache IoTDB</h3>
+                    <article class="project-card" id="iotdb">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/iotdb.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/iotdb" target="_blank" rel="noreferrer">Apache IoTDB</a> <span class="public-badge">Public</span></h3>
                         <p>实现 FFT 表函数，让用户直接用 SQL 对多列时序数据做频谱分析。修复求导函数的纳秒精度损失，先用整数计算时间差，让相隔 <strong>1 纳秒</strong>的两个采样点也能得到正确结果。</p>
-                        <div class="sources">
-                            <a href="https://github.com/apache/iotdb/pull/18006">FFT #18006</a>
-                            <a href="https://github.com/apache/iotdb/pull/19761">纳秒精度 #19761</a>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <a href="https://github.com/apache/iotdb/pull/18006" title="FFT #18006" aria-label="Apache IoTDB FFT #18006">#18006</a>
+                            <a href="https://github.com/apache/iotdb/pull/19761" title="纳秒精度 #19761" aria-label="Apache IoTDB 纳秒精度 #19761">#19761</a>
                         </div>
                     </article>
-                    <article id="spring-amqp">
-                        <img src="assets/logos/spring.png" width="44" height="44" alt="">
-                        <h3>Spring AMQP</h3>
+                    <article class="project-card" id="spring-amqp">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/spring.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/spring-projects/spring-amqp" target="_blank" rel="noreferrer">Spring AMQP</a> <span class="public-badge">Public</span></h3>
                         <p>修复 AsyncRabbitTemplate 发送失败后仍等待回复、占用消费者的问题。在本地 RabbitMQ 连续模拟 20 次失败，滞留请求从 <strong>20 个降至 0 个</strong>，全部尝试只用到 1 个消费者。</p>
-                        <div class="sources">
-                            <a href="https://github.com/spring-projects/spring-amqp/pull/4009">异常清理 #4009</a>
-                            <a href="https://github.com/spring-projects/spring-amqp/pull/4000">消息后处理 #4000</a>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <a href="https://github.com/spring-projects/spring-amqp/pull/4009" title="异常清理 #4009" aria-label="Spring AMQP 异常清理 #4009">#4009</a>
+                            <a href="https://github.com/spring-projects/spring-amqp/pull/4000" title="消息后处理 #4000" aria-label="Spring AMQP 消息后处理 #4000">#4000</a>
                         </div>
                     </article>
-                    <article id="tsfile">
-                        <img src="assets/logos/tsfile.svg" width="44" height="44" alt="">
-                        <h3>Apache TsFile</h3>
+                    <article class="project-card" id="tsfile">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/tsfile.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/tsfile" target="_blank" rel="noreferrer">Apache TsFile</a> <span class="public-badge">Public</span></h3>
                         <p>为表模型开发 Spark DataSource V2 连接器，支持本地文件批量读写、列裁剪和时间条件下推。修复 Python 客户端增删列后列名与数据错位的问题。</p>
-                        <div class="sources">
-                            <a href="https://github.com/apache/tsfile/pull/845">Spark 连接器 #845</a>
-                            <a href="https://github.com/apache/tsfile/pull/1180">Python Tablet #1180</a>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <a href="https://github.com/apache/tsfile/pull/845" title="Spark 连接器 #845" aria-label="Apache TsFile Spark 连接器 #845">#845</a>
+                            <a href="https://github.com/apache/tsfile/pull/1180" title="Python Tablet #1180" aria-label="Apache TsFile Python Tablet #1180">#1180</a>
                         </div>
                     </article>
-                    <article id="vue">
-                        <img src="assets/logos/vue.svg" width="44" height="44" alt="">
-                        <h3>Vue.js Core</h3>
+                    <article class="project-card" id="vue">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/vue.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/vuejs/core" target="_blank" rel="noreferrer">Vue.js Core</a> <span class="public-badge">Public</span></h3>
                         <p>调整 Vapor 的函数模板引用调用时机，让条件渲染的输入框插入 DOM 后再执行聚焦。修复 KeepAlive 与 Suspense 嵌套时误缓存尚未挂载的子组件、导致页面切换报错的问题。</p>
-                        <div class="sources">
-                            <a href="https://github.com/vuejs/core/pull/16605">Vapor #16605</a>
-                            <a href="https://github.com/vuejs/core/pull/15291">组件缓存 #15291</a>
+                        <div class="project-meta">
+                            <span><i class="language-dot typescript"></i>TypeScript</span>
+                            <a href="https://github.com/vuejs/core/pull/16605" title="Vapor #16605" aria-label="Vue.js Core Vapor #16605">#16605</a>
+                            <a href="https://github.com/vuejs/core/pull/15291" title="组件缓存 #15291" aria-label="Vue.js Core 组件缓存 #15291">#15291</a>
                         </div>
                     </article>
-                </section>
+                    <article class="project-card" id="zuioj">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/avatar.jpg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/DaZuiZui/ZuiOJ" target="_blank" rel="noreferrer">ZuiOJ</a> <span class="public-badge">Creator</span></h3>
+                        <p>基于 Spring Cloud 和 Vue 设计在线评测与竞赛平台。用 Redis 缓存测试用例，接入 go-judge 沙箱，让一次编译的产物可运行多组用例，并按题目限制 CPU 时间和内存。</p>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <span>Spring Cloud · Vue · Redis</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
 
-                <section id="projects">
-                    <h2>更多开源项目</h2>
-                    <div class="topic">
+            <section class="resume-section reveal" id="contributions">
+                <h2 class="pill-title">Open Source</h2>
+                <div class="skill-groups">
+                    <div>
                         <h3>消息与数据访问</h3>
                         <p>修正 <a href="https://github.com/apache/kafka/pull/24876">Apache Kafka</a> 消息生成器的默认值，补齐跨版本序列化测试。在 <a href="https://github.com/spring-projects/spring-integration/pull/12057">Spring Integration</a> 中修复远程文件流异常后的会话泄漏，完善 <a href="https://github.com/spring-projects/spring-kafka/pull/5137">Spring Kafka</a> 的空值匹配和 <a href="https://github.com/spring-projects/spring-data-commons/pull/3603">Spring Data Commons</a> 的排序对象哈希计算。</p>
                     </div>
-                    <div class="topic">
+                    <div>
                         <h3>AI 网关与流式交互</h3>
                         <p>为 <a href="https://github.com/apache/shenyu/pull/9520">Apache ShenYu</a> 的 AI 代理设计 SSE 连接退出机制，配置热更新后为旧流设置固定宽限期。修复 <a href="https://github.com/apache/shenyu-dashboard/pull/862">ShenYu Dashboard</a> 删除 Dubbo 节点时的地址错位。在 <a href="https://github.com/Simon-He95/markstream-vue/pull/714">Markstream Vue</a> 中按帧合并滚动操作，用户回看消息时暂停自动跟随。</p>
                     </div>
-                    <div class="topic">
+                    <div>
                         <h3>构建工具与并发</h3>
                         <p>修复 <a href="https://github.com/vitejs/vite/pull/23009">Vite</a> 热更新后并发服务端渲染误判循环依赖的问题，解除 <a href="https://github.com/rolldown/rolldown/pull/9475">Rolldown</a> 监听器关闭时 Rust 调度器与 JavaScript 回调相互等待的死锁。为 <a href="https://github.com/apache/asyncband/pull/547">Apache Asyncband</a> 补充同一键下新旧并发请求的隔离测试。</p>
                     </div>
-                    <div class="topic">
+                    <div>
                         <h3>开源工程与发布</h3>
                         <p>为 <a href="https://github.com/apache/magpie/pull/3650">Apache Magpie</a> 实现 Gradle 多模块适配器，逐个核对发布包与 CycloneDX 软件物料清单。为 Linux Foundation 的 <a href="https://github.com/linuxfoundation/crowd.dev/pull/5685">crowd.dev</a> 和 <a href="https://github.com/linuxfoundation/lfx-review-agent/pull/104">LFX Review Agent</a> 修复提交记录漏采和仓库分页遗漏。</p>
                     </div>
-                    <div class="topic">
+                    <div>
                         <h3>企业应用与开发者教育</h3>
                         <p>为 <a href="https://github.com/apache/luovell/pull/1655">Apache Luovell</a> 实现跨格式片段的 Word 公式占位符替换，修复 <a href="https://github.com/mybatis/mybatis-3/pull/3996">MyBatis</a> 输出含处理指令的 XML 节点时的空指针异常。为 Google 的 <a href="https://github.com/google/xrblocks/pull/912">XR Blocks</a> 编写触屏漫游指南，为 <a href="https://github.com/google/comprehensive-rust/pull/3397">Comprehensive Rust</a> 课程补充锁守卫与 RAII 的关联示例。</p>
                     </div>
-                    <details id="repositories">
-                        <summary>查看全部 60 个外部仓库及 PR 数量</summary>
-                        <p>统计截至 <time datetime="2026-12-29">2026 年 12 月 29 日</time> 由 DaZuiZui 向外部公开仓库提交的所有 PR，按提交数排序。</p>
-                        <ul class="repo-list">
-                            <li><a href="https://github.com/apache/opendal/pulls?q=is%3Apr+author%3ADaZuiZui">apache/opendal <span>71</span></a></li>
-                            <li><a href="https://github.com/apache/seatunnel/pulls?q=is%3Apr+author%3ADaZuiZui">apache/seatunnel <span>62</span></a></li>
-                            <li><a href="https://github.com/apache/iotdb/pulls?q=is%3Apr+author%3ADaZuiZui">apache/iotdb <span>60</span></a></li>
-                            <li><a href="https://github.com/apache/luovell/pulls?q=is%3Apr+author%3ADaZuiZui">apache/luovell <span>23</span></a></li>
-                            <li><a href="https://github.com/apache/shenyu-dashboard/pulls?q=is%3Apr+author%3ADaZuiZui">apache/shenyu-dashboard <span>18</span></a></li>
-                            <li><a href="https://github.com/apache/magpie/pulls?q=is%3Apr+author%3ADaZuiZui">apache/magpie <span>15</span></a></li>
-                            <li><a href="https://github.com/apache/tsfile/pulls?q=is%3Apr+author%3ADaZuiZui">apache/tsfile <span>14</span></a></li>
-                            <li><a href="https://github.com/vuejs/core/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/core <span>14</span></a></li>
-                            <li><a href="https://github.com/Simon-He95/markstream-vue/pulls?q=is%3Apr+author%3ADaZuiZui">Simon-He95/markstream-vue <span>13</span></a></li>
-                            <li><a href="https://github.com/apache/shenyu/pulls?q=is%3Apr+author%3ADaZuiZui">apache/shenyu <span>7</span></a></li>
-                            <li><a href="https://github.com/apache/asyncband/pulls?q=is%3Apr+author%3ADaZuiZui">apache/asyncband <span>5</span></a></li>
-                            <li><a href="https://github.com/rolldown/rolldown/pulls?q=is%3Apr+author%3ADaZuiZui">rolldown/rolldown <span>4</span></a></li>
-                            <li><a href="https://github.com/spring-projects/spring-amqp/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-amqp <span>4</span></a></li>
-                            <li><a href="https://github.com/vitejs/vite/pulls?q=is%3Apr+author%3ADaZuiZui">vitejs/vite <span>4</span></a></li>
-                            <li><a href="https://github.com/lov-team/dagoujiao/pulls?q=is%3Apr+author%3ADaZuiZui">lov-team/dagoujiao <span>3</span></a></li>
-                            <li><a href="https://github.com/mybatis/mybatis-3/pulls?q=is%3Apr+author%3ADaZuiZui">mybatis/mybatis-3 <span>3</span></a></li>
-                            <li><a href="https://github.com/Snailclimb/JavaGuide/pulls?q=is%3Apr+author%3ADaZuiZui">Snailclimb/JavaGuide <span>3</span></a></li>
-                            <li><a href="https://github.com/spring-projects/spring-integration/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-integration <span>3</span></a></li>
-                            <li><a href="https://github.com/vitejs/docs-cn/pulls?q=is%3Apr+author%3ADaZuiZui">vitejs/docs-cn <span>3</span></a></li>
-                            <li><a href="https://github.com/alibaba/ali-dbhub/pulls?q=is%3Apr+author%3ADaZuiZui">alibaba/ali-dbhub <span>2</span></a></li>
-                            <li><a href="https://github.com/implement-study/sql-insight/pulls?q=is%3Apr+author%3ADaZuiZui">implement-study/sql-insight <span>2</span></a></li>
-                            <li><a href="https://github.com/spring-projects/spring-kafka/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-kafka <span>2</span></a></li>
-                            <li><a href="https://github.com/Tencent/tdesign-react/pulls?q=is%3Apr+author%3ADaZuiZui">Tencent/tdesign-react <span>2</span></a></li>
-                            <li><a href="https://github.com/vuejs-translations/docs-zh-hk/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs-translations/docs-zh-hk <span>2</span></a></li>
-                            <li><a href="https://github.com/vuejs/awesome-vue/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/awesome-vue <span>2</span></a></li>
-                            <li><a href="https://github.com/alibaba/easyexcel/pulls?q=is%3Apr+author%3ADaZuiZui">alibaba/easyexcel <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/airavata-custos/pulls?q=is%3Apr+author%3ADaZuiZui">apache/airavata-custos <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/commons-lang/pulls?q=is%3Apr+author%3ADaZuiZui">apache/commons-lang <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/dolphinscheduler/pulls?q=is%3Apr+author%3ADaZuiZui">apache/dolphinscheduler <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/echarts/pulls?q=is%3Apr+author%3ADaZuiZui">apache/echarts <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/echarts-doc/pulls?q=is%3Apr+author%3ADaZuiZui">apache/echarts-doc <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/iotdb-docs/pulls?q=is%3Apr+author%3ADaZuiZui">apache/iotdb-docs <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/kafka/pulls?q=is%3Apr+author%3ADaZuiZui">apache/kafka <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/tomcat/pulls?q=is%3Apr+author%3ADaZuiZui">apache/tomcat <span>1</span></a></li>
-                            <li><a href="https://github.com/apache/tooling-memory/pulls?q=is%3Apr+author%3ADaZuiZui">apache/tooling-memory <span>1</span></a></li>
-                            <li><a href="https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3ADaZuiZui">BerriAI/litellm <span>1</span></a></li>
-                            <li><a href="https://github.com/common-intellisense/common-intellisense/pulls?q=is%3Apr+author%3ADaZuiZui">common-intellisense/common-intellisense <span>1</span></a></li>
-                            <li><a href="https://github.com/ecomfe/zrender/pulls?q=is%3Apr+author%3ADaZuiZui">ecomfe/zrender <span>1</span></a></li>
-                            <li><a href="https://github.com/ElementUI/awesome-element/pulls?q=is%3Apr+author%3ADaZuiZui">ElementUI/awesome-element <span>1</span></a></li>
-                            <li><a href="https://github.com/glacierwisdom/wisdomGPT/pulls?q=is%3Apr+author%3ADaZuiZui">glacierwisdom/wisdomGPT <span>1</span></a></li>
-                            <li><a href="https://github.com/google/comprehensive-rust/pulls?q=is%3Apr+author%3ADaZuiZui">google/comprehensive-rust <span>1</span></a></li>
-                            <li><a href="https://github.com/google/xrblocks/pulls?q=is%3Apr+author%3ADaZuiZui">google/xrblocks <span>1</span></a></li>
-                            <li><a href="https://github.com/ikun-svelte/ikun-ui/pulls?q=is%3Apr+author%3ADaZuiZui">ikun-svelte/ikun-ui <span>1</span></a></li>
-                            <li><a href="https://github.com/kansoku-trade/kansoku/pulls?q=is%3Apr+author%3ADaZuiZui">kansoku-trade/kansoku <span>1</span></a></li>
-                            <li><a href="https://github.com/liao-hao/opendal/pulls?q=is%3Apr+author%3ADaZuiZui">liao-hao/opendal <span>1</span></a></li>
-                            <li><a href="https://github.com/linuxfoundation/crowd.dev/pulls?q=is%3Apr+author%3ADaZuiZui">linuxfoundation/crowd.dev <span>1</span></a></li>
-                            <li><a href="https://github.com/linuxfoundation/lfx-review-agent/pulls?q=is%3Apr+author%3ADaZuiZui">linuxfoundation/lfx-review-agent <span>1</span></a></li>
-                            <li><a href="https://github.com/linuxfoundation/lfx-skills/pulls?q=is%3Apr+author%3ADaZuiZui">linuxfoundation/lfx-skills <span>1</span></a></li>
-                            <li><a href="https://github.com/lov-team/claude-relay-service/pulls?q=is%3Apr+author%3ADaZuiZui">lov-team/claude-relay-service <span>1</span></a></li>
-                            <li><a href="https://github.com/onu-ui/onu-ui/pulls?q=is%3Apr+author%3ADaZuiZui">onu-ui/onu-ui <span>1</span></a></li>
-                            <li><a href="https://github.com/opensource4you/astraea/pulls?q=is%3Apr+author%3ADaZuiZui">opensource4you/astraea <span>1</span></a></li>
-                            <li><a href="https://github.com/oxc-project/oxc/pulls?q=is%3Apr+author%3ADaZuiZui">oxc-project/oxc <span>1</span></a></li>
-                            <li><a href="https://github.com/QuantumNous/new-api/pulls?q=is%3Apr+author%3ADaZuiZui">QuantumNous/new-api <span>1</span></a></li>
-                            <li><a href="https://github.com/spring-projects/spring-data-commons/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-data-commons <span>1</span></a></li>
-                            <li><a href="https://github.com/spring-projects/spring-petclinic/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-petclinic <span>1</span></a></li>
-                            <li><a href="https://github.com/Tencent/tdesign-common/pulls?q=is%3Apr+author%3ADaZuiZui">Tencent/tdesign-common <span>1</span></a></li>
-                            <li><a href="https://github.com/vue-vine/vue-vine/pulls?q=is%3Apr+author%3ADaZuiZui">vue-vine/vue-vine <span>1</span></a></li>
-                            <li><a href="https://github.com/vuejs/vue/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/vue <span>1</span></a></li>
-                            <li><a href="https://github.com/vuejs/vue-vapor/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/vue-vapor <span>1</span></a></li>
-                            <li><a href="https://github.com/xiaolincoder/CS-Base/pulls?q=is%3Apr+author%3ADaZuiZui">xiaolincoder/CS-Base <span>1</span></a></li>
-                        </ul>
-                    </details>
-                </section>
+                </div>
+                <details id="repositories">
+                    <summary>查看全部 60 个外部仓库及 PR 数量</summary>
+                    <p>统计截至 <time datetime="2026-12-29">2026 年 12 月 29 日</time> 由 DaZuiZui 向外部公开仓库提交的所有 PR，按提交数排序。</p>
+                    <ul class="repo-list">
+                        <li><a href="https://github.com/apache/opendal/pulls?q=is%3Apr+author%3ADaZuiZui">apache/opendal <span>71</span></a></li>
+                        <li><a href="https://github.com/apache/seatunnel/pulls?q=is%3Apr+author%3ADaZuiZui">apache/seatunnel <span>62</span></a></li>
+                        <li><a href="https://github.com/apache/iotdb/pulls?q=is%3Apr+author%3ADaZuiZui">apache/iotdb <span>60</span></a></li>
+                        <li><a href="https://github.com/apache/luovell/pulls?q=is%3Apr+author%3ADaZuiZui">apache/luovell <span>23</span></a></li>
+                        <li><a href="https://github.com/apache/shenyu-dashboard/pulls?q=is%3Apr+author%3ADaZuiZui">apache/shenyu-dashboard <span>18</span></a></li>
+                        <li><a href="https://github.com/apache/magpie/pulls?q=is%3Apr+author%3ADaZuiZui">apache/magpie <span>15</span></a></li>
+                        <li><a href="https://github.com/apache/tsfile/pulls?q=is%3Apr+author%3ADaZuiZui">apache/tsfile <span>14</span></a></li>
+                        <li><a href="https://github.com/vuejs/core/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/core <span>14</span></a></li>
+                        <li><a href="https://github.com/Simon-He95/markstream-vue/pulls?q=is%3Apr+author%3ADaZuiZui">Simon-He95/markstream-vue <span>13</span></a></li>
+                        <li><a href="https://github.com/apache/shenyu/pulls?q=is%3Apr+author%3ADaZuiZui">apache/shenyu <span>7</span></a></li>
+                        <li><a href="https://github.com/apache/asyncband/pulls?q=is%3Apr+author%3ADaZuiZui">apache/asyncband <span>5</span></a></li>
+                        <li><a href="https://github.com/rolldown/rolldown/pulls?q=is%3Apr+author%3ADaZuiZui">rolldown/rolldown <span>4</span></a></li>
+                        <li><a href="https://github.com/spring-projects/spring-amqp/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-amqp <span>4</span></a></li>
+                        <li><a href="https://github.com/vitejs/vite/pulls?q=is%3Apr+author%3ADaZuiZui">vitejs/vite <span>4</span></a></li>
+                        <li><a href="https://github.com/lov-team/dagoujiao/pulls?q=is%3Apr+author%3ADaZuiZui">lov-team/dagoujiao <span>3</span></a></li>
+                        <li><a href="https://github.com/mybatis/mybatis-3/pulls?q=is%3Apr+author%3ADaZuiZui">mybatis/mybatis-3 <span>3</span></a></li>
+                        <li><a href="https://github.com/Snailclimb/JavaGuide/pulls?q=is%3Apr+author%3ADaZuiZui">Snailclimb/JavaGuide <span>3</span></a></li>
+                        <li><a href="https://github.com/spring-projects/spring-integration/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-integration <span>3</span></a></li>
+                        <li><a href="https://github.com/vitejs/docs-cn/pulls?q=is%3Apr+author%3ADaZuiZui">vitejs/docs-cn <span>3</span></a></li>
+                        <li><a href="https://github.com/alibaba/ali-dbhub/pulls?q=is%3Apr+author%3ADaZuiZui">alibaba/ali-dbhub <span>2</span></a></li>
+                        <li><a href="https://github.com/implement-study/sql-insight/pulls?q=is%3Apr+author%3ADaZuiZui">implement-study/sql-insight <span>2</span></a></li>
+                        <li><a href="https://github.com/spring-projects/spring-kafka/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-kafka <span>2</span></a></li>
+                        <li><a href="https://github.com/Tencent/tdesign-react/pulls?q=is%3Apr+author%3ADaZuiZui">Tencent/tdesign-react <span>2</span></a></li>
+                        <li><a href="https://github.com/vuejs-translations/docs-zh-hk/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs-translations/docs-zh-hk <span>2</span></a></li>
+                        <li><a href="https://github.com/vuejs/awesome-vue/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/awesome-vue <span>2</span></a></li>
+                        <li><a href="https://github.com/alibaba/easyexcel/pulls?q=is%3Apr+author%3ADaZuiZui">alibaba/easyexcel <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/airavata-custos/pulls?q=is%3Apr+author%3ADaZuiZui">apache/airavata-custos <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/commons-lang/pulls?q=is%3Apr+author%3ADaZuiZui">apache/commons-lang <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/dolphinscheduler/pulls?q=is%3Apr+author%3ADaZuiZui">apache/dolphinscheduler <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/echarts/pulls?q=is%3Apr+author%3ADaZuiZui">apache/echarts <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/echarts-doc/pulls?q=is%3Apr+author%3ADaZuiZui">apache/echarts-doc <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/iotdb-docs/pulls?q=is%3Apr+author%3ADaZuiZui">apache/iotdb-docs <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/kafka/pulls?q=is%3Apr+author%3ADaZuiZui">apache/kafka <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/tomcat/pulls?q=is%3Apr+author%3ADaZuiZui">apache/tomcat <span>1</span></a></li>
+                        <li><a href="https://github.com/apache/tooling-memory/pulls?q=is%3Apr+author%3ADaZuiZui">apache/tooling-memory <span>1</span></a></li>
+                        <li><a href="https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3ADaZuiZui">BerriAI/litellm <span>1</span></a></li>
+                        <li><a href="https://github.com/common-intellisense/common-intellisense/pulls?q=is%3Apr+author%3ADaZuiZui">common-intellisense/common-intellisense <span>1</span></a></li>
+                        <li><a href="https://github.com/ecomfe/zrender/pulls?q=is%3Apr+author%3ADaZuiZui">ecomfe/zrender <span>1</span></a></li>
+                        <li><a href="https://github.com/ElementUI/awesome-element/pulls?q=is%3Apr+author%3ADaZuiZui">ElementUI/awesome-element <span>1</span></a></li>
+                        <li><a href="https://github.com/glacierwisdom/wisdomGPT/pulls?q=is%3Apr+author%3ADaZuiZui">glacierwisdom/wisdomGPT <span>1</span></a></li>
+                        <li><a href="https://github.com/google/comprehensive-rust/pulls?q=is%3Apr+author%3ADaZuiZui">google/comprehensive-rust <span>1</span></a></li>
+                        <li><a href="https://github.com/google/xrblocks/pulls?q=is%3Apr+author%3ADaZuiZui">google/xrblocks <span>1</span></a></li>
+                        <li><a href="https://github.com/ikun-svelte/ikun-ui/pulls?q=is%3Apr+author%3ADaZuiZui">ikun-svelte/ikun-ui <span>1</span></a></li>
+                        <li><a href="https://github.com/kansoku-trade/kansoku/pulls?q=is%3Apr+author%3ADaZuiZui">kansoku-trade/kansoku <span>1</span></a></li>
+                        <li><a href="https://github.com/liao-hao/opendal/pulls?q=is%3Apr+author%3ADaZuiZui">liao-hao/opendal <span>1</span></a></li>
+                        <li><a href="https://github.com/linuxfoundation/crowd.dev/pulls?q=is%3Apr+author%3ADaZuiZui">linuxfoundation/crowd.dev <span>1</span></a></li>
+                        <li><a href="https://github.com/linuxfoundation/lfx-review-agent/pulls?q=is%3Apr+author%3ADaZuiZui">linuxfoundation/lfx-review-agent <span>1</span></a></li>
+                        <li><a href="https://github.com/linuxfoundation/lfx-skills/pulls?q=is%3Apr+author%3ADaZuiZui">linuxfoundation/lfx-skills <span>1</span></a></li>
+                        <li><a href="https://github.com/lov-team/claude-relay-service/pulls?q=is%3Apr+author%3ADaZuiZui">lov-team/claude-relay-service <span>1</span></a></li>
+                        <li><a href="https://github.com/onu-ui/onu-ui/pulls?q=is%3Apr+author%3ADaZuiZui">onu-ui/onu-ui <span>1</span></a></li>
+                        <li><a href="https://github.com/opensource4you/astraea/pulls?q=is%3Apr+author%3ADaZuiZui">opensource4you/astraea <span>1</span></a></li>
+                        <li><a href="https://github.com/oxc-project/oxc/pulls?q=is%3Apr+author%3ADaZuiZui">oxc-project/oxc <span>1</span></a></li>
+                        <li><a href="https://github.com/QuantumNous/new-api/pulls?q=is%3Apr+author%3ADaZuiZui">QuantumNous/new-api <span>1</span></a></li>
+                        <li><a href="https://github.com/spring-projects/spring-data-commons/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-data-commons <span>1</span></a></li>
+                        <li><a href="https://github.com/spring-projects/spring-petclinic/pulls?q=is%3Apr+author%3ADaZuiZui">spring-projects/spring-petclinic <span>1</span></a></li>
+                        <li><a href="https://github.com/Tencent/tdesign-common/pulls?q=is%3Apr+author%3ADaZuiZui">Tencent/tdesign-common <span>1</span></a></li>
+                        <li><a href="https://github.com/vue-vine/vue-vine/pulls?q=is%3Apr+author%3ADaZuiZui">vue-vine/vue-vine <span>1</span></a></li>
+                        <li><a href="https://github.com/vuejs/vue/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/vue <span>1</span></a></li>
+                        <li><a href="https://github.com/vuejs/vue-vapor/pulls?q=is%3Apr+author%3ADaZuiZui">vuejs/vue-vapor <span>1</span></a></li>
+                        <li><a href="https://github.com/xiaolincoder/CS-Base/pulls?q=is%3Apr+author%3ADaZuiZui">xiaolincoder/CS-Base <span>1</span></a></li>
+                    </ul>
+                </details>
+            </section>
 
-                <section id="experience">
-                    <h2>开发经历</h2>
-                    <div class="topic">
-                        <h3>全栈工程师 <span>2017 年至今</span></h3>
-                        <p>用 Java、Spring Boot 和 Vue 构建 Web 应用，负责数据建模、服务接口、权限设计、前端交互与部署。</p>
+            <section class="resume-section reveal" id="experience">
+                <h2 class="pill-title">Experience</h2>
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <div>
+                            <h3>Full Stack Developer</h3>
+                            <p>Product Engineering · Web Platform</p>
+                        </div>
+                        <span class="years">2017 — Present</span>
                     </div>
-                    <div class="topic">
-                        <h3><a href="https://github.com/DaZuiZui/ZuiOJ">ZuiOJ ↗</a> 创作者</h3>
-                        <p>基于 Spring Cloud 和 Vue 设计在线评测与竞赛平台。用 Redis 缓存测试用例，接入 go-judge 沙箱，让一次编译的产物可运行多组用例，并按题目限制 CPU 时间和内存。</p>
+                    <ul>
+                        <li>用 Java、Spring Boot 和 Vue 构建 Web 应用，负责数据建模、服务接口、权限设计、前端交互与部署。</li>
+                        <li>创建 <a href="https://github.com/DaZuiZui/ZuiOJ">ZuiOJ</a> 在线评测平台，负责从竞赛流程、服务设计到沙箱评测的完整实现。</li>
+                    </ul>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <div>
+                            <h3>Open-source Engineer</h3>
+                            <p>Apache SeaTunnel · Vue Ecosystem</p>
+                        </div>
+                        <span class="years">2023 — Present</span>
                     </div>
-                    <div class="topic">
-                        <h3>开源开发者 <span>2023 年至今</span></h3>
-                        <p>从 <a href="https://github.com/vuejs/vue/pull/12926">Vue 的 KeepAlive 组件</a>开始参与开源协作。2026 年加入 Apache-Taipei，成为 Apache SeaTunnel Committer，参与 Zeta 引擎与 Connector V2 的开发和维护，修复 <a href="https://github.com/apache/seatunnel/pull/14027">InfluxDB 分片分配失败后任务仍报告成功</a>的问题。</p>
-                    </div>
-                </section>
+                    <ul>
+                        <li>从 <a href="https://github.com/vuejs/vue/pull/12926">Vue 的 KeepAlive 组件</a>开始参与开源协作。2026 年加入 Apache-Taipei，成为 Apache SeaTunnel Committer，参与 Zeta 引擎与 Connector V2 的开发和维护，修复 <a href="https://github.com/apache/seatunnel/pull/14027">InfluxDB 分片分配失败后任务仍报告成功</a>的问题。</li>
+                        <li>截至 2026 年 12 月 29 日，向 60 个外部公开仓库提交了 376 个 PR，其中 284 个来自 Apache 旗下的 18 个仓库。</li>
+                    </ul>
+                </article>
+            </section>
 
-                <section id="skills">
-                    <h2>技术栈与语言</h2>
-                    <dl class="skills">
-                        <div><dt>后端与数据</dt><dd>Java · Spring Boot · Spring Cloud · MyBatis · MySQL · Redis · Kafka · Spark</dd></div>
-                        <div><dt>前端与工具链</dt><dd>Vue 3 · TypeScript · JavaScript · Vite · Rolldown · HTML · CSS</dd></div>
-                        <div><dt>系统与工程</dt><dd>Rust · Go · Python · Linux · Docker · Git · CI/CD · 性能分析与回归测试</dd></div>
-                        <div id="languages"><dt>语言</dt><dd>中文（母语） · 英语（技术文档与书面沟通）</dd></div>
-                    </dl>
-                </section>
-                <footer>
-                    <a href="https://github.com/DaZuiZui">GitHub ↗</a>
+            <section class="resume-section reveal" id="skills">
+                <h2 class="pill-title">Toolkit</h2>
+                <div class="skill-groups">
+                    <div>
+                        <h3>Backend</h3>
+                        <p>Java · Spring Boot · Spring Cloud · MyBatis · MySQL · Redis · Kafka · Spark</p>
+                    </div>
+                    <div>
+                        <h3>Frontend</h3>
+                        <p>Vue 3 · TypeScript · JavaScript · Vite · Rolldown · HTML · CSS</p>
+                    </div>
+                    <div>
+                        <h3>Engineering</h3>
+                        <p>Rust · Go · Python · Linux · Docker · Git · CI/CD · 性能分析与回归测试</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="resume-section reveal" id="languages">
+                <h2 class="pill-title">Languages</h2>
+                <div class="language-list">
+                    <div><strong>中文</strong><span>母语</span></div>
+                    <div><strong>English</strong><span>技术文档与书面沟通</span></div>
+                </div>
+            </section>
+
+            <footer class="resume-footer reveal">
+                <p>代码里拥有我的梦，为了我的梦而前行。</p>
+                <div>
+                    <a href="../" target="_blank" rel="noreferrer">Blog ↗</a>
+                    <a href="https://github.com/DaZuiZui" target="_blank" rel="noreferrer">GitHub ↗</a>
                     <a href="../open-source/">2026 开源记录 ↗</a>
-                    <a href="../llms.txt" lang="en">llms.txt</a>
-                    <span>更新于 <time datetime="2026-12-29">2026-12-29</time></span>
-                </footer>
-            </div>
+                    <a href="../llms.txt">llms.txt</a>
+                </div>
+                <small>Last updated · <time datetime="2026-12-29">December 2026</time></small>
+            </footer>
         </main>
+    </div>
+
+    <div class="floating-actions" aria-label="简历操作">
+        <button class="action-copy" type="button" id="copy-email">
+            <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+            <span>Copy Email</span>
+        </button>
+        <button class="action-print" type="button" id="print-resume">
+            <svg aria-hidden="true"><use href="#icon-file"></use></svg>
+            <span>PDF</span>
+        </button>
+        <span class="action-divider" aria-hidden="true"></span>
+        <button class="action-theme" type="button" id="toggle-theme" aria-label="切换深浅主题">
+            <svg class="moon-icon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+            <svg class="sun-icon" aria-hidden="true"><use href="#icon-sun"></use></svg>
+        </button>
     </div>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -321,6 +494,6 @@
         <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
     </svg>
 
-    <script src="script.js?v=8"></script>
+    <script src="script.js?v=9"></script>
 </body>
 </html>

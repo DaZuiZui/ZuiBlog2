@@ -17,7 +17,7 @@
  * under the License.
  */
 
-const email = document.querySelector('a[href^="mailto:"]').textContent.trim();
+const EMAIL = 'bryanyang0225@gmail.com';
 const root = document.documentElement;
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 const copyButton = document.getElementById('copy-email');
@@ -34,20 +34,20 @@ function showToast(message) {
 
 async function copyEmail() {
     try {
-        await navigator.clipboard.writeText(email);
-        copyButton.querySelector('span').textContent = '已复制';
+        await navigator.clipboard.writeText(EMAIL);
+        copyButton.querySelector('span').textContent = 'Copied!';
         showToast('邮箱已复制到剪贴板');
         window.setTimeout(() => {
-            copyButton.querySelector('span').textContent = '复制邮箱';
+            copyButton.querySelector('span').textContent = 'Copy Email';
         }, 2000);
     } catch (error) {
-        window.location.href = `mailto:${email}`;
+        window.location.href = `mailto:${EMAIL}`;
     }
 }
 
 function setTheme(theme) {
     root.dataset.theme = theme;
-    themeMeta.setAttribute('content', theme === 'dark' ? '#101421' : '#f8f9fd');
+    themeMeta.setAttribute('content', theme === 'dark' ? '#111c18' : '#eff9ef');
     try {
         localStorage.setItem('resume-theme', theme);
     } catch (error) {
@@ -76,8 +76,32 @@ function initializeTheme() {
     setTheme(prefersDark ? 'dark' : 'light');
 }
 
+function initializeReveal() {
+    const sections = document.querySelectorAll('.reveal');
+
+    if (!('IntersectionObserver' in window)) {
+        sections.forEach(section => section.classList.add('visible'));
+        return;
+    }
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        rootMargin: '0px 0px -6% 0px',
+        threshold: 0.08
+    });
+
+    sections.forEach(section => observer.observe(section));
+}
+
 copyButton.addEventListener('click', copyEmail);
 printButton.addEventListener('click', () => window.print());
 themeButton.addEventListener('click', toggleTheme);
 
 initializeTheme();
+initializeReveal();
