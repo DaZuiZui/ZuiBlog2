@@ -921,12 +921,6 @@ html[data-theme="dark"] .action-theme .sun-icon {
     inset: 0;
 }
 
-.project-meta a {
-    position: relative;
-    font-size: 11px;
-}
-
-.project-meta a,
 .skill-groups a,
 .timeline-item a,
 .repo-list a,
@@ -939,7 +933,6 @@ summary {
     color: var(--accent-strong);
 }
 
-.project-meta a:hover,
 .skill-groups a:hover,
 .timeline-item a:hover,
 .repo-list a:hover,
@@ -971,11 +964,8 @@ summary {
     font-weight: 600;
 }
 
-details p {
-    margin: 12px 0;
-}
-
 .repo-list {
+    margin-top: 12px;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(255px, 100%), 1fr));
     column-gap: 22px;
@@ -983,17 +973,10 @@ details p {
 }
 
 .repo-list a {
-    display: flex;
-    justify-content: space-between;
-    gap: 8px;
+    display: block;
     padding: 8px 0;
     border-top: 1px solid var(--line);
     overflow-wrap: anywhere;
-}
-
-.repo-list span {
-    color: var(--muted);
-    font-family: var(--mono);
 }
 
 @media screen and (min-width: 901px) and (max-width: 1259px) {
