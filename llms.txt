@@ -4,17 +4,16 @@
 
 ## Profile
 
-- [简历 / Résumé](https://dazui.dev/resume/): Chinese résumé with contact information, projects, engineering results and links to the original pull requests.
+- [简历 / Résumé](https://dazui.dev/resume/): Chinese résumé with contact information, engineering experience and project outcomes.
 - [GitHub profile](https://github.com/DaZuiZui): Public repositories and community roles.
 - [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ): Online judge and programming contest platform built with Spring Boot, Spring Cloud, Redis and Vue.
 
 ## Selected open-source work
 
-- [Apache SeaTunnel](https://dazui.dev/resume/#seatunnel): Zeta execution recovery and record lifetime in Disruptor queues.
-- [Apache OpenDAL](https://dazui.dev/resume/#opendal): WebDAV directory listing performance and Java storage bindings.
-- [Apache IoTDB](https://dazui.dev/resume/#iotdb): SQL spectral analysis and nanosecond timestamp precision.
-- [Spring AMQP](https://dazui.dev/resume/#spring-amqp): Request cleanup and RabbitMQ consumer reuse after failed sends.
-- [Apache TsFile](https://dazui.dev/resume/#tsfile): Spark DataSource V2 and Python client data alignment.
-- [Vue.js Core](https://dazui.dev/resume/#vue): Vapor rendering and component lifecycle.
-- [Additional contributions](https://dazui.dev/resume/#projects): Apache Kafka, ShenYu, Magpie, Spring, Vite, Rolldown, Linux Foundation and Google projects.
-- [Public pull requests](https://github.com/search?q=author%3ADaZuiZui+is%3Apr+is%3Apublic+-user%3ADaZuiZui&type=pullrequests): All PRs submitted to external public repositories, including open, closed and merged work.
+- [Apache SeaTunnel](https://dazui.dev/resume/#seatunnel): Improved distributed job recovery and data synchronization across connectors.
+- [Apache OpenDAL](https://dazui.dev/resume/#opendal): Reduced redundant storage requests and expanded file verification and version recovery across language bindings.
+- [Apache IoTDB](https://dazui.dev/resume/#iotdb): Extended SQL time-series analytics and improved accuracy for high-frequency signals.
+- [Spring AMQP](https://dazui.dev/resume/#spring-amqp): Improved resource reuse when asynchronous messages fail to send.
+- [Apache TsFile](https://dazui.dev/resume/#tsfile): Added Spark integration and improved data consistency across language clients.
+- [Vue.js Core](https://dazui.dev/resume/#vue): Improved asynchronous rendering and component caching during navigation.
+- [Additional contributions](https://dazui.dev/resume/#contributions): Apache Kafka, ShenYu, Magpie, Spring, Vite, Rolldown, Linux Foundation and Google projects.
