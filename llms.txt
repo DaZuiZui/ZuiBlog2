@@ -6,33 +6,47 @@
 
 - [简历 / Résumé](https://dazui.dev/resume/): Chinese résumé with contact information, engineering experience and project outcomes.
 - [GitHub profile](https://github.com/DaZuiZui): Contributions to 63 external public repositories, including 21 Apache and 5 Spring repositories, as of 2026-12-30.
-- [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ): Online judge and programming contest platform built with Spring Boot, Spring Cloud, Redis and Vue.
 
-## Apache
+## Projects
 
-- [Apache SeaTunnel](https://dazui.dev/resume/#seatunnel): Committer working on Zeta scheduling, checkpoint recovery and reliable data synchronization across connectors.
-- [Apache OpenDAL](https://dazui.dev/resume/#opendal): Reduced redundant storage requests and extended file verification and version recovery across language bindings.
-- [Apache IoTDB](https://dazui.dev/resume/#iotdb): Added SQL-based spectral analysis and improved downsampling and time precision for high-frequency signals.
+- [Apache SeaTunnel](https://dazui.dev/resume/#seatunnel): Committer working on Zeta job scheduling, checkpoint recovery and reliable data synchronization across eight source connectors.
+- [MyBatis 3](https://dazui.dev/resume/#mybatis): Fixed XML node rendering, strengthened JavaBean setter checks and corrected annotation mapping examples.
+- [Apache Kafka](https://dazui.dev/resume/#kafka): Improved serialization of empty record sets across protocol versions.
+- [Apache OpenDAL](https://dazui.dev/resume/#opendal): Reduced redundant metadata requests and extended file verification and version recovery across language bindings.
+- [Apache IoTDB](https://dazui.dev/resume/#iotdb): Added SQL spectral analysis and improved downsampling and time precision for high-frequency signals.
 - [Apache TsFile](https://dazui.dev/resume/#tsfile): Added Spark integration and improved data consistency across Java, Python and C++ clients.
-- [Apache ShenYu](https://dazui.dev/resume/#shenyu): Improved AI model routing, streaming connection management and service discovery during failover.
-- [ShenYu integrations](https://dazui.dev/resume/#shenyu-platform): Contributed to ShenYu Dashboard, the .NET client, Plugin Store and Agent Gateway documentation.
-- [Middleware](https://dazui.dev/resume/#apache-middleware): Improved Apache Kafka protocol compatibility, Tomcat locale handling, Airavata Custos input validation, Commons Lang formatting and DolphinScheduler pagination.
-- [Reporting and visualization](https://dazui.dev/resume/#apache-data): Extended Apache Luovell document templates and the Apache ECharts toolbox API. Improved high-resolution exports in zrender.
-- [Developer tooling](https://dazui.dev/resume/#apache-tooling): Extended Apache Magpie's code-hosting integrations and software bill of materials generation, Tooling Memory approval output and Apache Asyncband concurrency benchmarks.
-
-## Vue and frontend infrastructure
-
-- [Vue.js Core](https://dazui.dev/resume/#vue): Contributed to the Vue 3 compiler and runtime, Vue Vapor event handling and Vue 2 component caching.
-- [Markstream Vue](https://dazui.dev/resume/#markstream): Improved Markdown rendering and scroll stability in streaming AI conversations.
-- [Vite](https://dazui.dev/resume/#vite): Improved module resolution and build manifests, Rolldown file watching and Oxc code transformation.
-- [Vue community](https://dazui.dev/resume/#vue-ecosystem): Contributed translations, documentation and examples to Vue, Vite, Vue Vine, Onu UI, Awesome Vue and Awesome Element.
-
-## Spring
-
+- [Apache ShenYu](https://dazui.dev/resume/#shenyu): Improved model routing, streaming connections and service discovery during failover. Authored Agent Gateway guides.
+- [Vue.js Core](https://dazui.dev/resume/#vue): Improved Vue 3 compilation, reactivity, asynchronous rendering and component teardown. Contributed to Traditional Chinese documentation.
+- [Markstream Vue](https://dazui.dev/resume/#markstream): Improved scroll stability during streaming Markdown rendering and enabled language-specific code block renderers.
 - [Spring AMQP](https://dazui.dev/resume/#spring-amqp): Improved resource cleanup and message property handling in asynchronous RabbitMQ requests.
 - [Spring Integration](https://dazui.dev/resume/#spring-integration): Improved remote file stream cleanup and resource pool resizing.
-- [Spring messaging and data](https://dazui.dev/resume/#spring-ecosystem): Improved test support in Spring for Apache Kafka, sort key consistency in Spring Data Commons and Chinese localization in Spring PetClinic.
-
-## Other contributions
-
-- [Open-source work](https://dazui.dev/resume/#contributions): Linux Foundation projects, MyBatis, Google XR Blocks and Comprehensive Rust.
+- [Spring for Apache Kafka](https://dazui.dev/resume/#spring-kafka): Improved test diagnostics for records with null keys or values.
+- [Spring Data Commons](https://dazui.dev/resume/#spring-data-commons): Made typed and property-based sort keys interchangeable in hash-based collections.
+- [Apache Luovell](https://dazui.dev/resume/#luovell): Extended Excel templates with dynamic columns and pivot tables and improved nested Word table layout.
+- [Apache Magpie](https://dazui.dev/resume/#magpie): Unified review and CI queries across code hosts and expanded SBOM generation for Java, Go, Rust and JavaScript.
+- [Vite](https://dazui.dev/resume/#vite): Improved module resolution, worker asset tracking and file watching. Translated Vite 5 release notes into Chinese.
+- [ZuiOJ](https://dazui.dev/resume/#zuioj): Created an online judge and contest platform that reuses compiled programs across test cases.
+- [ShenYu Dashboard](https://dazui.dev/resume/#shenyu-dashboard): Preserved routing settings and MCP tool drafts across editor mode changes.
+- [ShenYu .NET Client](https://dazui.dev/resume/#shenyu-dotnet): Extended integration checks for service registration and invalid etcd settings.
+- [ShenYu Plugin Store](https://dazui.dev/resume/#shenyu-plugins): Added end-to-end verification of TARS routing through the gateway.
+- [Apache Tomcat](https://dazui.dev/resume/#tomcat): Preserved accepted language preferences when enforcing locale limits.
+- [Spring PetClinic](https://dazui.dev/resume/#petclinic): Localized welcome and validation messages for Chinese users.
+- [Apache DolphinScheduler](https://dazui.dev/resume/#dolphinscheduler): Simplified pagination logic in the scheduler API.
+- [Apache ECharts](https://dazui.dev/resume/#echarts): Exposed and documented the toolbox extension API for custom chart actions.
+- [zrender](https://dazui.dev/resume/#zrender): Preserved custom canvas layers in high-resolution image exports.
+- [Apache Commons Lang](https://dazui.dev/resume/#commons-lang): Preserved punctuation around optional time units during duration formatting.
+- [Apache Airavata Custos](https://dazui.dev/resume/#custos): Improved input validation and distinguished invalid requests from data conflicts.
+- [Apache Asyncband](https://dazui.dev/resume/#asyncband): Expanded queue benchmarks and verified isolation across coalesced requests.
+- [Apache Tooling Memory](https://dazui.dev/resume/#tooling-memory): Aligned approval results between the CLI and MCP clients.
+- [Vue Vapor](https://dazui.dev/resume/#vue-vapor): Documented compiler transformations for conditional rendering and event binding.
+- [Vue 2](https://dazui.dev/resume/#vue2): Improved component eviction when lowering the KeepAlive cache limit.
+- [Rolldown](https://dazui.dev/resume/#rolldown): Prevented watch shutdown stalls and stabilized chunk content hashes.
+- [Oxc](https://dazui.dev/resume/#oxc): Corrected object rest transformation across multiple declarations.
+- [Vue Vine](https://dazui.dev/resume/#vue-vine): Edited the component specification and its Vue 3, Vite and TypeScript prerequisites.
+- [Onu UI](https://dazui.dev/resume/#onu-ui): Clarified local setup steps in the contributor guide.
+- [Awesome Vue](https://dazui.dev/resume/#awesome-vue): Contributed online judge and insurance application examples.
+- [Awesome Element](https://dazui.dev/resume/#awesome-element): Contributed ZuiBlog as an example of Element UI in a blogging platform.
+- [crowd.dev](https://dazui.dev/resume/#crowd): Improved Git parsing to prevent missing contributions in Linux Foundation community metrics.
+- [LFX Review Agent](https://dazui.dev/resume/#lfx-review-agent): Fixed repository discovery when the Linux Foundation review agent encounters short result pages.
+- [Google XR Blocks](https://dazui.dev/resume/#xr-blocks): Documented touchscreen navigation in the XR simulator.
+- [Google Comprehensive Rust](https://dazui.dev/resume/#comprehensive-rust): Connected mutex guard guidance to the resource lifetime example in the Rust curriculum.
