@@ -34,7 +34,7 @@
     <meta property="og:description" content="ZuiOJ 创作者，Apache-Taipei 与 Vue Vine 团队成员。分布式数据处理、存储引擎与前端框架的工程实践。">
     <meta property="og:image" content="https://dazui.dev/resume/assets/victoria-harbour.png">
     <meta property="og:image:alt" content="维多利亚港落日下的红帆船与香港天际线">
-    <link rel="stylesheet" href="styles.css?v=11">
+    <link rel="stylesheet" href="styles.css?v=12">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -61,7 +61,7 @@
             ],
             "knowsLanguage": ["zh", "en"],
             "knowsAbout": [
-                "Java", "Rust", "TypeScript", "MySQL", "Redis", "Apache SeaTunnel", "Apache OpenDAL",
+                "Java", "Rust", "TypeScript", "MyBatis", "MySQL", "Redis", "Apache SeaTunnel", "Apache OpenDAL",
                 "Apache IoTDB", "Apache TsFile", "Apache Kafka", "Apache ShenYu", "Apache ECharts",
                 "Apache Magpie", "Apache Luovell", "Vue.js", "Vue Vapor", "Vue Vine", "Markstream Vue",
                 "Vite", "Rolldown", "Oxc", "Spring Boot", "Spring AMQP", "Spring Integration",
@@ -223,10 +223,34 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/apache/seatunnel" target="_blank" rel="noreferrer">Apache SeaTunnel</a> <span class="public-badge">Committer</span></h3>
-                        <p>参与 Zeta 分布式执行引擎与连接器开发，优化任务调度和检查点恢复机制。改进 IoTDB、Paimon、Kudu 等 8 种数据源的分片异常处理，降低作业恢复时重复执行和遗漏数据的风险。</p>
+                        <p>参与 Zeta 分布式执行引擎与连接器开发，优化任务调度和检查点恢复。改进 IoTDB、Paimon、Kudu 等 8 种数据源的分片异常处理，降低作业恢复时重复执行和遗漏数据的风险。</p>
                         <div class="project-meta">
                             <span><i class="language-dot java"></i>Java</span>
                             <span>Zeta · Connector V2</span>
+                        </div>
+                    </article>
+                    <article class="project-card" id="mybatis">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/mybatis.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/mybatis/mybatis-3" target="_blank" rel="noreferrer">MyBatis 3</a> <span class="public-badge">Public</span></h3>
+                        <p>修复 XML 节点输出异常，完整保留文本和子节点。补齐 JavaBean 可写属性测试，修正注解映射示例中的编译错误。</p>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <span>XML · JavaBeans · ORM</span>
+                        </div>
+                    </article>
+                    <article class="project-card" id="kafka">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/kafka.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/kafka" target="_blank" rel="noreferrer">Apache Kafka</a> <span class="public-badge">Public</span></h3>
+                        <p>改进消息协议的默认值处理，避免空记录集引发序列化异常，提升消息在不同协议版本间传输的兼容性。</p>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <span>Protocol · 消息序列化</span>
                         </div>
                     </article>
                     <article class="project-card" id="opendal">
@@ -235,7 +259,7 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/apache/opendal" target="_blank" rel="noreferrer">Apache OpenDAL</a> <span class="public-badge">Public</span></h3>
-                        <p>复用对象存储目录查询返回的元数据，减少逐个查询文件的网络开销。为多语言客户端扩展文件校验和历史版本恢复能力。</p>
+                        <p>复用对象存储目录查询返回的元数据，减少按文件逐次发起的网络请求。扩展多语言客户端的文件校验与版本恢复能力。</p>
                         <div class="project-meta">
                             <span><i class="language-dot rust"></i>Rust</span>
                             <span>WebDAV · Java · Go</span>
@@ -247,7 +271,7 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/apache/iotdb" target="_blank" rel="noreferrer">Apache IoTDB</a> <span class="public-badge">Public</span></h3>
-                        <p>为时序查询引擎引入 <a href="https://github.com/apache/iotdb-docs">SQL 频谱分析</a>，支持在库内直接分析高频信号。优化降采样和纳秒级时间计算，减少峰值遗漏与精度损失。</p>
+                        <p>为时序引擎引入 <a href="https://github.com/apache/iotdb-docs">SQL 频谱分析</a>，支持直接在库内分析高频信号。优化降采样与纳秒级时间计算，减少峰值遗漏和精度损失。</p>
                         <div class="project-meta">
                             <span><i class="language-dot java"></i>Java</span>
                             <span>SQL · 时序分析</span>
@@ -271,7 +295,7 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/apache/shenyu" target="_blank" rel="noreferrer">Apache ShenYu</a> <span class="public-badge">Public</span></h3>
-                        <p>完善 AI 网关的模型路由与访问控制，优化流式连接的回收机制。改进服务发现与重连逻辑，降低配置热更新和主节点切换对请求转发的影响。</p>
+                        <p>优化 AI 网关的模型路由、长连接管理与服务发现，降低配置更新和主节点切换对请求转发的影响。编写 <a href="https://github.com/apache/shenyu-website">Agent Gateway 接入指南</a>。</p>
                         <div class="project-meta">
                             <span><i class="language-dot java"></i>Java</span>
                             <span>AI Gateway · SSE · WebSocket</span>
@@ -283,7 +307,7 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/vuejs/core" target="_blank" rel="noreferrer">Vue.js Core</a> <span class="public-badge">Public</span></h3>
-                        <p>参与 Vue 3 编译器与响应式系统开发，改进异步渲染与组件卸载。完善 <a href="https://github.com/vuejs/vue-vapor">Vue Vapor</a> 事件处理与 <a href="https://github.com/vuejs/vue">Vue 2</a> 缓存策略，减少页面切换时的状态错乱。</p>
+                        <p>参与 Vue 3 编译器和响应式系统开发，改进异步渲染与组件卸载，避免复用已卸载的组件。参与<a href="https://github.com/vuejs-translations/docs-zh-hk">繁体中文文档</a>翻译。</p>
                         <div class="project-meta">
                             <span><i class="language-dot typescript"></i>TypeScript</span>
                             <span>Vue · Vapor · SSR</span>
@@ -295,7 +319,7 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/Simon-He95/markstream-vue" target="_blank" rel="noreferrer">Markstream Vue</a> <span class="public-badge">Public</span></h3>
-                        <p>优化 AI 对话中的流式 Markdown 渲染，减少长回复生成时的页面跳动。支持按编程语言选择代码块渲染器，提升复杂消息的展示灵活性。</p>
+                        <p>优化 AI 对话中的流式 Markdown 渲染，减少长回复生成时的页面跳动。支持按编程语言选择代码块渲染器。</p>
                         <div class="project-meta">
                             <span><i class="language-dot vue"></i>Vue</span>
                             <span>TypeScript · Markdown</span>
@@ -307,7 +331,7 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/spring-projects/spring-amqp" target="_blank" rel="noreferrer">Spring AMQP</a> <span class="public-badge">Public</span></h3>
-                        <p>优化 RabbitMQ 异步请求与应答流程，在发送失败时及时释放资源，减少待处理请求积压。完善消息属性传递，保持消息处理前后的语义一致。</p>
+                        <p>优化 RabbitMQ 异步请求与应答流程，发送失败时及时释放资源，减少待处理请求积压。完善消息属性传递，保持处理前后的语义一致。</p>
                         <div class="project-meta">
                             <span><i class="language-dot java"></i>Java</span>
                             <span>Spring · RabbitMQ</span>
@@ -319,10 +343,58 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/spring-projects/spring-integration" target="_blank" rel="noreferrer">Spring Integration</a> <span class="public-badge">Public</span></h3>
-                        <p>改进远程文件流的异常处理，避免传输中断后持续占用连接。优化资源池的动态调容，防止重复缩容导致可用资源耗尽。</p>
+                        <p>完善远程文件流的异常处理，避免传输中断后持续占用连接。改进资源池动态调容，防止连续缩容耗尽可用资源。</p>
                         <div class="project-meta">
                             <span><i class="language-dot java"></i>Java</span>
                             <span>Spring · 文件传输 · 资源管理</span>
+                        </div>
+                    </article>
+                    <article class="project-card" id="spring-kafka">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/spring.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/spring-projects/spring-kafka" target="_blank" rel="noreferrer">Spring for Apache Kafka</a> <span class="public-badge">Public</span></h3>
+                        <p>改进消息断言对空键、空值的处理，让开发者能直接定位消息内容差异。同步更新消费者配置示例，适配新版接口。</p>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <span>Kafka · 消息断言</span>
+                        </div>
+                    </article>
+                    <article class="project-card" id="spring-data-commons">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/spring.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/spring-projects/spring-data-commons" target="_blank" rel="noreferrer">Spring Data Commons</a> <span class="public-badge">Public</span></h3>
+                        <p>统一类型安全排序与字段名排序的哈希计算，使两种方式构造的等价排序条件都能在集合中准确查回同一条记录。</p>
+                        <div class="project-meta">
+                            <span><i class="language-dot java"></i>Java</span>
+                            <span>Spring Data · 排序</span>
+                        </div>
+                    </article>
+                    <article class="project-card" id="luovell">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/luovell.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/luovell" target="_blank" rel="noreferrer">Apache Luovell</a> <span class="public-badge">Public</span></h3>
+                        <p>支持为 Excel 各工作表独立配置动态列，并从模板生成透视表。优化 Word 嵌套表格填充，减少多组报表明细错位。</p>
+                        <div class="project-meta">
+                            <span><i class="language-dot csharp"></i>C#</span>
+                            <span>Excel · Word</span>
+                        </div>
+                    </article>
+                    <article class="project-card" id="magpie">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/magpie.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/magpie" target="_blank" rel="noreferrer">Apache Magpie</a> <span class="public-badge">Public</span></h3>
+                        <p>统一 GitLab、Forgejo 等平台的代码评审与构建状态查询，支持为 Java、Go、Rust 和 JavaScript 项目生成软件物料清单。</p>
+                        <div class="project-meta">
+                            <span><i class="language-dot python"></i>Python</span>
+                            <span>CI · SBOM</span>
                         </div>
                     </article>
                     <article class="project-card" id="vite">
@@ -331,10 +403,10 @@
                             <span class="project-arrow" aria-hidden="true">↗</span>
                         </div>
                         <h3><a href="https://github.com/vitejs/vite" target="_blank" rel="noreferrer">Vite</a> <span class="public-badge">Public</span></h3>
-                        <p>改进模块解析与构建产物清单，减少 Worker 资源遗漏。优化 <a href="https://github.com/rolldown/rolldown">Rolldown</a> 文件监听和 <a href="https://github.com/oxc-project/oxc">Oxc</a> 代码转换，提升增量构建的稳定性。</p>
+                        <p>改进模块解析和构建清单生成，避免遗漏 Worker 引用的资源。减少文件监听误触发的重复构建，翻译 <a href="https://github.com/vitejs/docs-cn">Vite 5 中文发布说明</a>。</p>
                         <div class="project-meta">
                             <span><i class="language-dot typescript"></i>TypeScript</span>
-                            <span>Rust · Rolldown · Oxc</span>
+                            <span>Dev Server · Build</span>
                         </div>
                     </article>
                     <article class="project-card" id="zuioj">
@@ -349,48 +421,200 @@
                             <span>Spring Cloud · Vue · Redis</span>
                         </div>
                     </article>
+                    <article class="project-card project-compact" id="shenyu-dashboard">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/shenyu.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/shenyu-dashboard" target="_blank" rel="noreferrer">ShenYu Dashboard</a></h3>
+                        <p>改进路由规则和 MCP 工具编辑器，切换编辑模式时保留配置草稿，减少参数丢失。</p>
+                    </article>
+                    <article class="project-card project-compact" id="shenyu-dotnet">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/shenyu.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/shenyu-client-dotnet" target="_blank" rel="noreferrer">ShenYu .NET Client</a></h3>
+                        <p>完善服务注册与配置校验，提前发现节点命名和注册中心配置问题。</p>
+                    </article>
+                    <article class="project-card project-compact" id="shenyu-plugins">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/shenyu.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/shenyu-plugin-store" target="_blank" rel="noreferrer">ShenYu Plugin Store</a></h3>
+                        <p>补齐 TARS 网关路由的端到端验证，覆盖请求从网关到后端服务的转发过程。</p>
+                    </article>
+                    <article class="project-card project-compact" id="tomcat">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/tomcat.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/tomcat" target="_blank" rel="noreferrer">Apache Tomcat</a></h3>
+                        <p>修正浏览器语言偏好的解析逻辑，在限制语言数量时保留优先级较高的选项。</p>
+                    </article>
+                    <article class="project-card project-compact" id="petclinic">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/spring.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/spring-projects/spring-petclinic" target="_blank" rel="noreferrer">Spring PetClinic</a></h3>
+                        <p>为示例应用补充中文欢迎语、表单校验和重复提交提示。</p>
+                    </article>
+                    <article class="project-card project-compact" id="dolphinscheduler">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/dolphinscheduler.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/dolphinscheduler" target="_blank" rel="noreferrer">Apache DolphinScheduler</a></h3>
+                        <p>简化调度平台的分页计算，减少重复判断，让总页数的计算规则更易维护。</p>
+                    </article>
+                    <article class="project-card project-compact" id="echarts">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/echarts.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/echarts" target="_blank" rel="noreferrer">Apache ECharts</a></h3>
+                        <p>开放工具箱扩展接口并补充<a href="https://github.com/apache/echarts-doc">开发文档</a>，方便业务应用集成自定义图表操作。</p>
+                    </article>
+                    <article class="project-card project-compact" id="zrender">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/ecomfe.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/ecomfe/zrender" target="_blank" rel="noreferrer">zrender</a></h3>
+                        <p>修复高分辨率图片导出时自定义图层缺失的问题，使导出结果与画布显示一致。</p>
+                    </article>
+                    <article class="project-card project-compact" id="commons-lang">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/commons.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/commons-lang" target="_blank" rel="noreferrer">Apache Commons Lang</a></h3>
+                        <p>改进时长格式化，避免隐藏可选时间单位时误删相邻的括号或分隔符。</p>
+                    </article>
+                    <article class="project-card project-compact" id="custos">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/custos.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/airavata-custos" target="_blank" rel="noreferrer">Apache Airavata Custos</a></h3>
+                        <p>完善接口参数校验和错误响应，帮助调用方区分输入错误与数据冲突。</p>
+                    </article>
+                    <article class="project-card project-compact" id="asyncband">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="../demo/year/2026/apache-oak.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/asyncband" target="_blank" rel="noreferrer">Apache Asyncband</a></h3>
+                        <p>扩展并发队列的性能基准，验证请求合并时不同批次的等待者相互独立。</p>
+                    </article>
+                    <article class="project-card project-compact" id="tooling-memory">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="../demo/year/2026/apache-oak.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/apache/tooling-memory" target="_blank" rel="noreferrer">Apache Tooling Memory</a></h3>
+                        <p>统一命令行与 MCP 的审批结果格式，让自动化工具可以复用同一套解析逻辑。</p>
+                    </article>
+                    <article class="project-card project-compact" id="vue-vapor">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/vue.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/vuejs/vue-vapor" target="_blank" rel="noreferrer">Vue Vapor</a></h3>
+                        <p>补充编译器对条件渲染与事件绑定的源码说明，梳理模板指令的转换过程。</p>
+                    </article>
+                    <article class="project-card project-compact" id="vue2">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/vue.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/vuejs/vue" target="_blank" rel="noreferrer">Vue 2</a></h3>
+                        <p>改进 KeepAlive 组件缓存管理，降低缓存上限后及时清理超额实例。</p>
+                    </article>
+                    <article class="project-card project-compact" id="rolldown">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/rolldown.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/rolldown/rolldown" target="_blank" rel="noreferrer">Rolldown</a></h3>
+                        <p>改进文件监听的退出流程，避免构建任务关闭时阻塞，并稳定产物的内容哈希。</p>
+                    </article>
+                    <article class="project-card project-compact" id="oxc">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/oxc-project.jpg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/oxc-project/oxc" target="_blank" rel="noreferrer">Oxc</a></h3>
+                        <p>修正多组对象解构声明的代码转换，确保编译后正确保留剩余属性。</p>
+                    </article>
+                    <article class="project-card project-compact" id="vue-vine">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/vue-vine.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/vue-vine/vue-vine" target="_blank" rel="noreferrer">Vue Vine</a></h3>
+                        <p>校订组件开发规范，明确 Vue 3、Vite 与 TypeScript 的使用前提。</p>
+                    </article>
+                    <article class="project-card project-compact" id="onu-ui">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/onu-ui.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/onu-ui/onu-ui" target="_blank" rel="noreferrer">Onu UI</a></h3>
+                        <p>校订组件库贡献指南，梳理安装依赖和启动本地开发环境的步骤。</p>
+                    </article>
+                    <article class="project-card project-compact" id="awesome-vue">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/vue.svg" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/vuejs/awesome-vue" target="_blank" rel="noreferrer">Awesome Vue</a></h3>
+                        <p>补充在线评测与保险系统案例，展示 Vue 在竞赛平台和业务系统中的应用。</p>
+                    </article>
+                    <article class="project-card project-compact" id="awesome-element">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/elementui.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/ElementUI/awesome-element" target="_blank" rel="noreferrer">Awesome Element</a></h3>
+                        <p>补充 ZuiBlog 项目案例，展示 Element UI 在博客系统中的使用方式。</p>
+                    </article>
+                    <article class="project-card project-compact" id="crowd">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/linuxfoundation.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/linuxfoundation/crowd.dev" target="_blank" rel="noreferrer">crowd.dev</a></h3>
+                        <p>改进 Git 提交记录解析，避免特殊格式的提交信息造成社区贡献漏计。</p>
+                    </article>
+                    <article class="project-card project-compact" id="lfx-review-agent">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/linuxfoundation.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/linuxfoundation/lfx-review-agent" target="_blank" rel="noreferrer">LFX Review Agent</a></h3>
+                        <p>修正仓库分页扫描逻辑，避免返回条目较少时跳过后续待审查仓库。</p>
+                    </article>
+                    <article class="project-card project-compact" id="xr-blocks">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/google.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/google/xrblocks" target="_blank" rel="noreferrer">Google XR Blocks</a></h3>
+                        <p>补充模拟器触屏操作指南，说明如何在移动设备上控制视角与移动。</p>
+                    </article>
+                    <article class="project-card project-compact" id="comprehensive-rust">
+                        <div class="project-topline">
+                            <span class="project-mark"><img src="assets/logos/google.png" alt=""></span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </div>
+                        <h3><a href="https://github.com/google/comprehensive-rust" target="_blank" rel="noreferrer">Google Comprehensive Rust</a></h3>
+                        <p>将互斥锁的生命周期说明与资源自动释放示例关联，帮助读者理解锁的释放时机。</p>
+                    </article>
                 </div>
 
-                <div class="skill-groups" id="ecosystems">
-                    <div id="shenyu-platform">
-                        <h3>Apache 网关生态</h3>
-                        <p>改进 <a href="https://github.com/apache/shenyu-dashboard">ShenYu Dashboard</a> 的路由规则与 MCP 工具配置，减少编辑过程中的参数丢失。完善 <a href="https://github.com/apache/shenyu-client-dotnet">.NET 客户端</a> 和 <a href="https://github.com/apache/shenyu-plugin-store">Plugin Store</a> 的集成验证，编写 <a href="https://github.com/apache/shenyu-website">Agent Gateway 接入指南</a>。</p>
-                    </div>
-                    <div id="apache-middleware">
-                        <h3>Apache 中间件</h3>
-                        <p>改进 <a href="https://github.com/apache/kafka">Apache Kafka</a> 消息序列化的跨版本兼容性，完善 <a href="https://github.com/apache/tomcat">Tomcat</a> 的语言偏好解析与 <a href="https://github.com/apache/airavata-custos">Airavata Custos</a> 的接口校验。优化 <a href="https://github.com/apache/commons-lang">Commons Lang</a> 时长格式化与 <a href="https://github.com/apache/dolphinscheduler">DolphinScheduler</a> 分页逻辑。</p>
-                    </div>
-                    <div id="apache-data">
-                        <h3>报表与数据可视化</h3>
-                        <p>为 <a href="https://github.com/apache/luovell">Apache Luovell</a> 扩展 Excel 动态列、透视表与 Word 嵌套模板，减少报表错位。为 <a href="https://github.com/apache/echarts">Apache ECharts</a> 增加工具箱扩展接口与<a href="https://github.com/apache/echarts-doc">开发文档</a>，解决 <a href="https://github.com/ecomfe/zrender">zrender</a> 高清导出时的图层缺失问题。</p>
-                    </div>
-                    <div id="apache-tooling">
-                        <h3>开源工程与并发</h3>
-                        <p>扩展 <a href="https://github.com/apache/magpie">Apache Magpie</a> 的跨平台代码评审能力，支持为 Java、Go、Rust 和 JavaScript 项目生成软件物料清单。完善 <a href="https://github.com/apache/tooling-memory">Tooling Memory</a> 审批结果输出与 <a href="https://github.com/apache/asyncband">Apache Asyncband</a> 并发基准。</p>
-                    </div>
-                    <div id="vue-ecosystem">
-                        <h3>Vue 开发者生态</h3>
-                        <p>参与 <a href="https://github.com/vuejs-translations/docs-zh-hk">Vue 繁体中文文档</a>与 <a href="https://github.com/vitejs/docs-cn">Vite 中文文档</a>翻译，改进 <a href="https://github.com/vue-vine/vue-vine">Vue Vine</a> 和 <a href="https://github.com/onu-ui/onu-ui">Onu UI</a> 文档。向 <a href="https://github.com/vuejs/awesome-vue">Awesome Vue</a> 与 <a href="https://github.com/ElementUI/awesome-element">Awesome Element</a> 补充在线评测和博客系统案例。</p>
-                    </div>
-                    <div id="spring-ecosystem">
-                        <h3>Spring 消息与数据</h3>
-                        <p>完善 <a href="https://github.com/spring-projects/spring-kafka">Spring for Apache Kafka</a> 对空键值消息的测试支持，改进 <a href="https://github.com/spring-projects/spring-data-commons">Spring Data Commons</a> 的排序逻辑，使等价排序条件可用作同一查询键。补充 <a href="https://github.com/spring-projects/spring-petclinic">Spring PetClinic</a> 中文提示。</p>
-                    </div>
-                </div>
-            </section>
-
-            <section class="resume-section reveal" id="contributions">
-                <h2 class="pill-title">Open Source</h2>
-                <div class="skill-groups">
-                    <div>
-                        <h3>Linux Foundation</h3>
-                        <p>改进 <a href="https://github.com/linuxfoundation/crowd.dev">crowd.dev</a> 的提交记录解析和 <a href="https://github.com/linuxfoundation/lfx-review-agent">LFX Review Agent</a> 的仓库扫描，减少贡献统计与代码审查中的遗漏。</p>
-                    </div>
-                    <div>
-                        <h3>框架与技术教育</h3>
-                        <p>完善 <a href="https://github.com/mybatis/mybatis-3">MyBatis</a> 的 XML 处理与映射示例，为 Google 的 <a href="https://github.com/google/xrblocks">XR Blocks</a> 和 <a href="https://github.com/google/comprehensive-rust">Comprehensive Rust</a> 补充交互指南与教学示例。</p>
-                    </div>
-                </div>
                 <details id="repositories">
                     <summary>查看参与过的 63 个开源仓库</summary>
                     <ul class="repo-list">

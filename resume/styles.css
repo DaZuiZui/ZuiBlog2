@@ -632,6 +632,8 @@ html[data-theme="dark"] .pill-title {
 .language-dot.vue { background: #41b883; }
 .language-dot.rust { background: #dea584; }
 .language-dot.typescript { background: #3178c6; }
+.language-dot.csharp { background: #178600; }
+.language-dot.python { background: #3572a5; }
 
 .timeline-item {
     position: relative;
@@ -950,8 +952,40 @@ summary:hover {
     object-position: left;
 }
 
-[data-theme="dark"] img[src$="opendal.svg"] {
+[data-theme="dark"] img[src$="opendal.svg"],
+[data-theme="dark"] img[src$="kafka.png"] {
     filter: invert(1);
+}
+
+@media screen {
+    .project-card.project-compact {
+        min-height: 0;
+        padding: 16px 18px;
+    }
+
+    .project-compact .project-topline {
+        position: absolute;
+        inset: 16px 18px auto;
+    }
+
+    .project-compact .project-mark {
+        width: 32px;
+        height: 32px;
+        padding: 4px;
+        border-radius: 9px;
+    }
+
+    .project-compact h3 {
+        min-height: 32px;
+        margin: 0 18px 0 42px;
+        font-size: 16px;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+
+    .project-compact p {
+        margin-top: 10px;
+    }
 }
 
 details {
@@ -1244,7 +1278,7 @@ summary {
 
 @page {
     size: A4;
-    margin: 12mm;
+    margin: 10mm;
 }
 
 @media print {
@@ -1352,42 +1386,58 @@ summary {
     }
 
     .project-grid {
-        gap: 8px;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 4px 7px;
     }
 
     .project-card {
         min-height: 0;
-        padding: 9px 12px;
+        padding: 4px 8px;
+        border-radius: 8px;
         break-inside: avoid;
         box-shadow: none;
     }
 
+    .project-card:not(.project-card-wide) {
+        grid-column: span 3;
+    }
+
+    .project-grid .project-compact {
+        grid-column: span 2;
+    }
+
     .project-card h3 {
-        margin: 0 0 0 34px;
-        font-size: 15px;
+        margin: 0 0 0 21px;
+        font-size: 12.5px;
+        line-height: 1.35;
+    }
+
+    .public-badge {
+        padding: 1px 5px;
     }
 
     .project-topline {
         position: absolute;
-        top: 8px;
-        left: 12px;
-        right: 12px;
+        inset: 4px 8px auto;
     }
 
     .project-mark {
-        width: 26px;
-        height: 26px;
-        padding: 3px;
+        width: 16px;
+        height: 16px;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+        border-radius: 3px;
     }
 
-    [data-theme="dark"] img[src$="opendal.svg"] {
+    [data-theme="dark"] .project-mark img {
         filter: none;
     }
 
     .project-card p {
-        margin-top: 5px;
-        font-size: 12px;
-        line-height: 1.5;
+        margin-top: 2px;
+        font-size: 11.5px;
+        line-height: 1.35;
     }
 
     .timeline-item li, .skill-groups p {
@@ -1395,14 +1445,8 @@ summary {
         line-height: 1.6;
     }
 
-    .project-meta {
-        padding-top: 3px;
-        font-size: 10px;
-    }
-
-    #ecosystems {
-        break-before: page;
-        margin-top: 0;
+    .project-meta, .project-arrow {
+        display: none;
     }
 
     .skill-groups > div {
