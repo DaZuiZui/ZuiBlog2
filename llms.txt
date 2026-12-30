@@ -1,19 +1,38 @@
 # Bryan Yang (DaZuiZui)
 
-> Bryan Yang is a Hong Kong-based full-stack engineer, Apache SeaTunnel Committer and creator of ZuiOJ. He is a member of Apache-Taipei and Vue Vine. His work covers fault recovery in distributed data pipelines, time-series queries, storage APIs and frontend infrastructure.
+> Bryan Yang (DaZuiZui) is a Hong Kong-based full-stack engineer, Apache SeaTunnel Committer and creator of ZuiOJ. He is a member of Apache-Taipei and Vue Vine. His open-source work spans distributed data processing, AI gateways, Vue rendering and Spring messaging.
 
 ## Profile
 
 - [简历 / Résumé](https://dazui.dev/resume/): Chinese résumé with contact information, engineering experience and project outcomes.
-- [GitHub profile](https://github.com/DaZuiZui): Public repositories and community roles.
+- [GitHub profile](https://github.com/DaZuiZui): Contributions to 63 external public repositories, including 21 Apache and 5 Spring repositories, as of 2026-12-30.
 - [ZuiOJ](https://github.com/DaZuiZui/ZuiOJ): Online judge and programming contest platform built with Spring Boot, Spring Cloud, Redis and Vue.
 
-## Selected open-source work
+## Apache
 
-- [Apache SeaTunnel](https://dazui.dev/resume/#seatunnel): Improved distributed job recovery and data synchronization across connectors.
-- [Apache OpenDAL](https://dazui.dev/resume/#opendal): Reduced redundant storage requests and expanded file verification and version recovery across language bindings.
-- [Apache IoTDB](https://dazui.dev/resume/#iotdb): Extended SQL time-series analytics and improved accuracy for high-frequency signals.
-- [Spring AMQP](https://dazui.dev/resume/#spring-amqp): Improved resource reuse when asynchronous messages fail to send.
-- [Apache TsFile](https://dazui.dev/resume/#tsfile): Added Spark integration and improved data consistency across language clients.
-- [Vue.js Core](https://dazui.dev/resume/#vue): Improved asynchronous rendering and component caching during navigation.
-- [Additional contributions](https://dazui.dev/resume/#contributions): Apache Kafka, ShenYu, Magpie, Spring, Vite, Rolldown, Linux Foundation and Google projects.
+- [Apache SeaTunnel](https://dazui.dev/resume/#seatunnel): Committer working on Zeta scheduling, checkpoint recovery and reliable data synchronization across connectors.
+- [Apache OpenDAL](https://dazui.dev/resume/#opendal): Reduced redundant storage requests and extended file verification and version recovery across language bindings.
+- [Apache IoTDB](https://dazui.dev/resume/#iotdb): Added SQL-based spectral analysis and improved downsampling and time precision for high-frequency signals.
+- [Apache TsFile](https://dazui.dev/resume/#tsfile): Added Spark integration and improved data consistency across Java, Python and C++ clients.
+- [Apache ShenYu](https://dazui.dev/resume/#shenyu): Improved AI model routing, streaming connection management and service discovery during failover.
+- [ShenYu integrations](https://dazui.dev/resume/#shenyu-platform): Contributed to ShenYu Dashboard, the .NET client, Plugin Store and Agent Gateway documentation.
+- [Middleware](https://dazui.dev/resume/#apache-middleware): Improved Apache Kafka protocol compatibility, Tomcat locale handling, Airavata Custos input validation, Commons Lang formatting and DolphinScheduler pagination.
+- [Reporting and visualization](https://dazui.dev/resume/#apache-data): Extended Apache Luovell document templates and the Apache ECharts toolbox API. Improved high-resolution exports in zrender.
+- [Developer tooling](https://dazui.dev/resume/#apache-tooling): Extended Apache Magpie's code-hosting integrations and software bill of materials generation, Tooling Memory approval output and Apache Asyncband concurrency benchmarks.
+
+## Vue and frontend infrastructure
+
+- [Vue.js Core](https://dazui.dev/resume/#vue): Contributed to the Vue 3 compiler and runtime, Vue Vapor event handling and Vue 2 component caching.
+- [Markstream Vue](https://dazui.dev/resume/#markstream): Improved Markdown rendering and scroll stability in streaming AI conversations.
+- [Vite](https://dazui.dev/resume/#vite): Improved module resolution and build manifests, Rolldown file watching and Oxc code transformation.
+- [Vue community](https://dazui.dev/resume/#vue-ecosystem): Contributed translations, documentation and examples to Vue, Vite, Vue Vine, Onu UI, Awesome Vue and Awesome Element.
+
+## Spring
+
+- [Spring AMQP](https://dazui.dev/resume/#spring-amqp): Improved resource cleanup and message property handling in asynchronous RabbitMQ requests.
+- [Spring Integration](https://dazui.dev/resume/#spring-integration): Improved remote file stream cleanup and resource pool resizing.
+- [Spring messaging and data](https://dazui.dev/resume/#spring-ecosystem): Improved test support in Spring for Apache Kafka, sort key consistency in Spring Data Commons and Chinese localization in Spring PetClinic.
+
+## Other contributions
+
+- [Open-source work](https://dazui.dev/resume/#contributions): Linux Foundation projects, MyBatis, Google XR Blocks and Comprehensive Rust.

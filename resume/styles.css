@@ -921,6 +921,11 @@ html[data-theme="dark"] .action-theme .sun-icon {
     inset: 0;
 }
 
+.project-card p a {
+    position: relative;
+    text-underline-offset: 3px;
+}
+
 .skill-groups a,
 .timeline-item a,
 .repo-list a,
@@ -1284,7 +1289,7 @@ summary {
 
     .profile-column {
         position: static;
-        margin-bottom: 15px;
+        margin-bottom: 10px;
     }
 
     .avatar-wrap {
@@ -1311,7 +1316,7 @@ summary {
     }
 
     .intro {
-        padding: 0 0 15px;
+        padding: 0 0 10px;
     }
 
     .hello {
@@ -1330,7 +1335,7 @@ summary {
 
     .intro-copy {
         font-size: 12px;
-        margin-top: 20px;
+        margin-top: 14px;
         line-height: 1.6;
     }
 
@@ -1339,16 +1344,20 @@ summary {
     }
 
     .resume-section {
-        padding: 15px 0;
+        padding: 10px 0;
     }
 
     .project-grid, .skill-groups, .language-list {
-        margin-top: 12px;
+        margin-top: 9px;
+    }
+
+    .project-grid {
+        gap: 8px;
     }
 
     .project-card {
         min-height: 0;
-        padding: 15px;
+        padding: 9px 12px;
         break-inside: avoid;
         box-shadow: none;
     }
@@ -1360,9 +1369,9 @@ summary {
 
     .project-topline {
         position: absolute;
-        top: 14px;
-        left: 14px;
-        right: 14px;
+        top: 8px;
+        left: 12px;
+        right: 12px;
     }
 
     .project-mark {
@@ -1376,7 +1385,9 @@ summary {
     }
 
     .project-card p {
+        margin-top: 5px;
         font-size: 12px;
+        line-height: 1.5;
     }
 
     .timeline-item li, .skill-groups p {
@@ -1385,20 +1396,20 @@ summary {
     }
 
     .project-meta {
-        padding-top: 6px;
+        padding-top: 3px;
         font-size: 10px;
     }
 
-    #contributions {
+    #ecosystems {
         break-before: page;
-        padding-top: 0;
-        border: 0;
+        margin-top: 0;
     }
 
     .skill-groups > div {
-        padding: 9px 0;
+        padding: 6px 0;
         gap: 12px;
         grid-template-columns: 124px 1fr;
+        break-inside: avoid;
     }
 
     .skill-groups h3 {
